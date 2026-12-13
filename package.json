@@ -1,0 +1,24 @@
+{
+  "name": "the-wrong-car",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Wrong Car — Bölüm 01: İlk Hata. Remotion ile tamamen kodla üretilen animasyonlu gençlik dizisi.",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Episode01 out/the-wrong-car-ep01.mp4",
+    "render:scene": "remotion render",
+    "thumbnail": "remotion still Thumbnail out/thumbnail.png",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
