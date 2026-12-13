@@ -175,8 +175,8 @@ export const PhoneOverlay: React.FC<{
               </div>
               <div style={{ fontFamily: display, fontWeight: 700, fontSize: 32, color: "#1f1a2e" }}>{title}</div>
             </div>
-            <div style={{ position: "absolute", left: 0, right: 0, bottom: 30, padding: "0 22px", display: "flex", flexDirection: "column", gap: 14 }}>
-              {visible.slice(-6).map((m, i) => {
+            <div style={{ position: "absolute", left: 0, right: 0, top: 136, bottom: 30, padding: "0 22px", display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: 14, overflow: "hidden" }}>
+              {visible.slice(-5).map((m, i) => {
                 const shownAt = m.at + (m.from === "them" ? 24 : 0);
                 const p = spring({ frame: frame - shownAt, fps: FPS, config: { damping: 14, stiffness: 200 } });
                 return (
