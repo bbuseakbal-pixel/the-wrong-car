@@ -8,6 +8,13 @@ Türkçe YouTube kanalı için **tamamen kodla** üretilen animasyonlu gençlik 
 - Fontlar projeye gömülü (Fredoka, Nunito, Caveat), render için internet gerekmez.
 - Toplam süre: ~12 dk (açılış + 8 sahne + kapanış).
 
+## Hazır video
+
+- [`video/The-Wrong-Car-Bolum-01.mp4`](video/The-Wrong-Car-Bolum-01.mp4): 1920×1080, 60 fps, 11:54 (repoya sığması için sıkıştırılmış, 77 MB)
+- [`video/thumbnail.png`](video/thumbnail.png): YouTube küçük resmi
+
+En yüksek kalite (≈200 MB) için `npm run render` ile kendin üretebilirsin.
+
 ## Kurulum
 
 ```bash
