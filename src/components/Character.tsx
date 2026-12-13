@@ -337,7 +337,7 @@ export const Character: React.FC<Props> = (p) => {
   const legSwing = walkPhase * 20;
   const armSwing = walkPhase * 18;
   const sleeve = o.jacket ?? (("dress" in o && o.dress) ? d.skin : o.top);
-  const skirt = ("skirt" in o && o.skirt) || ("dress" in o && o.dress);
+  const skirt = !!(("skirt" in o && o.skirt) || ("dress" in o && o.dress));
 
   // Kollar
   const shL: [number, number] = [-shoulder + 8, -448];
@@ -392,7 +392,7 @@ export const Character: React.FC<Props> = (p) => {
   );
 
   const torsoPath = `M ${-shoulder} -455 Q ${-shoulder - 8} -440 ${-shoulder + 4} -400 L ${-hip} -268 L ${hip} -268 L ${shoulder - 4} -400 Q ${shoulder + 8} -440 ${shoulder} -455 Q 0 -470 ${-shoulder} -455 Z`;
-  const dress = "dress" in o && o.dress;
+  const dress = !!("dress" in o && o.dress);
 
   const blink = blinkAmount(f, seed);
   const sway = p.walking ? walkPhase * 6 : Math.sin(f / 45 + seed) * 2;
