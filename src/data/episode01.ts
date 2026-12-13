@@ -126,7 +126,7 @@ export const EPISODE_01: SceneDef[] = [
       { k: "act", dur: 0.8 },
       { k: "set", who: "nina", facing: "right" },
       { k: "line", who: "nina", text: "Dur... bu benim arabam değil mi?", mood: "curious" },
-      { k: "act", dur: 4.2, fx: "spill", sfx: "splash", caption: "AĞIR ÇEKİM", cam: { x: 900, y: 690, zoom: 1.6 } },
+      { k: "act", dur: 4.2, fx: "spill", sfx: "splash", cam: { x: 860, y: 640, zoom: 1.45 } },
       { k: "line", who: "nina", text: "HAYIR! HAYIR, HAYIR, HAYIR!", mood: "shocked", sfx: "gasp" },
       { k: "act", dur: 1.4, fx: "wipe" },
       { k: "set", who: "harry", visible: true, x: 300, mood: "annoyed" },
