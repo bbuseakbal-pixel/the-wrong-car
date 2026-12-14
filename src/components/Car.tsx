@@ -1,51 +1,69 @@
 import React from "react";
 
 /**
- * Siyah lüks SUV (yan görünüş, burnu solda). (0,0) = iki tekerleğin ortası, zemin.
- * Gövde ~ x:-360..360, kaput üst yüzeyi y ≈ -235 (x:-340..-130).
+ * Siyah lüks, alçak-sportif SUV (yan görünüş, burnu solda).
+ * (0,0) = iki tekerleğin ortası, zemin. Kaput üst yüzeyi y ≈ -236 (x:-330..-140).
  */
 export const HOOD = { x1: -330, x2: -140, y: -236 };
 
 export const Car: React.FC<{ wheelRot?: number; lights?: number; shine?: number }> = ({ wheelRot = 0, lights = 0, shine = 0 }) => (
   <g>
-    <ellipse cx={0} cy={6} rx={380} ry={22} fill="#000" opacity={0.28} />
+    <ellipse cx={0} cy={6} rx={390} ry={22} fill="#000" opacity={0.3} />
+    <defs>
+      <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#2a2b33" />
+        <stop offset="0.35" stopColor="#141519" />
+        <stop offset="1" stopColor="#0b0b0e" />
+      </linearGradient>
+      <linearGradient id="carGlass" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stopColor="#1c2433" />
+        <stop offset="1" stopColor="#0e131c" />
+      </linearGradient>
+    </defs>
     {/* gövde */}
     <path
-      d="M -360 -60 L -362 -170 Q -358 -222 -320 -232 L -140 -246 L -90 -350 Q -80 -366 -56 -368 L 300 -368 Q 330 -366 340 -340 L 366 -240 L 370 -60 Q 370 -40 350 -40 L -340 -40 Q -360 -40 -360 -60 Z"
-      fill="#15161c"
+      d="M -372 -70 L -374 -168 Q -372 -214 -336 -228 L -150 -242 Q -110 -246 -86 -262 L -10 -318 Q 12 -330 50 -331 L 250 -328 Q 300 -324 330 -296 L 372 -250 Q 384 -236 384 -210 L 382 -76 Q 380 -52 356 -52 L -350 -52 Q -372 -52 -372 -70 Z"
+      fill="url(#carBody)"
     />
-    {/* parlama */}
-    <path d="M -330 -226 L -150 -240 L -150 -232 L -330 -218 Z" fill="#ffffff" opacity={0.12 + shine * 0.3} />
-    <path d="M -60 -360 L 300 -360 L 300 -354 L -60 -354 Z" fill="#ffffff" opacity={0.18} />
-    {/* camlar */}
-    <path d="M -120 -246 L -76 -340 Q -70 -350 -56 -350 L 90 -350 L 90 -246 Z" fill="#2d3a52" />
-    <path d="M 106 -350 L 290 -350 Q 306 -348 312 -334 L 334 -246 L 106 -246 Z" fill="#2d3a52" />
-    <path d="M -100 -250 L -60 -336 L -30 -336 L -70 -250 Z" fill="#ffffff" opacity={0.12} />
-    <path d="M 140 -250 L 170 -336 L 190 -336 L 160 -250 Z" fill="#ffffff" opacity={0.1} />
-    {/* kapı çizgileri */}
-    <path d="M 98 -246 L 98 -70 M -126 -240 L -110 -70" stroke="#0a0a0e" strokeWidth={4} fill="none" />
-    <rect x={20} y={-206} width={44} height={8} rx={4} fill="#5a5d68" />
-    <rect x={230} y={-206} width={44} height={8} rx={4} fill="#5a5d68" />
-    <path d="M -350 -130 L 360 -130" stroke="#2a2c36" strokeWidth={3} />
-    {/* far + stop */}
-    <path d="M -362 -190 L -320 -196 L -322 -170 L -360 -166 Z" fill={lights > 0 ? "#fff8d0" : "#b9bcc6"} />
-    {lights > 0 && <ellipse cx={-400} cy={-180} rx={70 * lights} ry={30 * lights} fill="#fff6b0" opacity={0.35 * lights} />}
-    <path d="M 352 -250 L 368 -250 L 370 -190 L 356 -190 Z" fill={lights > 0 ? "#ff3b3b" : "#8a1d1d"} />
-    {lights > 0 && <ellipse cx={372} cy={-220} rx={30 * lights} ry={24 * lights} fill="#ff3b3b" opacity={0.35 * lights} />}
+    {/* bel çizgisi yansıması */}
+    <path d="M -366 -168 Q -150 -178 376 -190" stroke="#ffffff" strokeWidth={3} opacity={0.14 + shine * 0.3} fill="none" />
+    <path d="M -336 -222 L -150 -236" stroke="#ffffff" strokeWidth={5} opacity={0.16 + shine * 0.3} strokeLinecap="round" />
+    {/* camlar (yüzen tavan + krom çerçeve) */}
+    <path d="M -92 -252 L -6 -312 Q 12 -320 40 -320 L 246 -318 Q 290 -314 316 -290 L 344 -252 Z" fill="none" stroke="#9ea3ad" strokeWidth={5} />
+    <path d="M -86 -254 L -4 -310 Q 12 -317 38 -317 L 110 -316 L 110 -254 Z" fill="url(#carGlass)" />
+    <path d="M 126 -316 L 244 -315 Q 286 -311 310 -288 L 336 -254 L 126 -254 Z" fill="url(#carGlass)" />
+    <rect x={110} y={-318} width={16} height={66} fill="#0b0b0e" />
+    <path d="M -60 -258 L 0 -302 L 26 -302 L -34 -258 Z" fill="#ffffff" opacity={0.1} />
+    <path d="M 160 -258 L 190 -306 L 206 -306 L 176 -258 Z" fill="#ffffff" opacity={0.08} />
+    {/* ayna */}
+    <path d="M -96 -254 L -70 -258 L -66 -236 L -92 -232 Z" fill="#141519" />
+    {/* kapılar + gömme kollar */}
+    <path d="M 118 -250 L 116 -66 M -100 -246 L -110 -66" stroke="#050507" strokeWidth={3} fill="none" />
+    <rect x={20} y={-208} width={56} height={6} rx={3} fill="#3a3c45" />
+    <rect x={232} y={-208} width={56} height={6} rx={3} fill="#3a3c45" />
+    {/* alt krom + marşpiyel */}
+    <path d="M -230 -82 L 230 -82" stroke="#8d929c" strokeWidth={4} opacity={0.8} />
+    {/* ince farlar */}
+    <path d="M -374 -190 L -300 -200 L -304 -186 L -372 -178 Z" fill={lights > 0 ? "#fffbe6" : "#c7cad2"} />
+    {lights > 0 && <ellipse cx={-400} cy={-186} rx={70 * lights} ry={26 * lights} fill="#fff6b0" opacity={0.35 * lights} />}
     {/* ızgara */}
-    <rect x={-364} y={-150} width={20} height={50} rx={4} fill="#2a2c36" />
-    {/* tekerlekler */}
-    {[-230, 230].map((wx) => (
-      <g key={wx} transform={`translate(${wx},-50)`}>
-        <path d={`M -96 10 A 96 96 0 0 1 96 10`} fill="#08080b" />
-        <circle r={70} fill="#18181c" />
-        <circle r={44} fill="#9aa0ad" />
+    <path d="M -374 -160 L -340 -164 L -340 -110 L -373 -108 Z" fill="#1d1e24" stroke="#5a5d66" strokeWidth={2} />
+    {/* stop lambası */}
+    <path d="M 360 -262 L 384 -250 L 384 -222 L 360 -226 Z" fill={lights > 0 ? "#ff3b3b" : "#7a1a1a"} />
+    {lights > 0 && <ellipse cx={388} cy={-240} rx={30 * lights} ry={22 * lights} fill="#ff3b3b" opacity={0.35 * lights} />}
+    {/* tekerlekler: büyük çok kollu jantlar */}
+    {[-236, 236].map((wx) => (
+      <g key={wx} transform={`translate(${wx},-58)`}>
+        <path d="M -100 12 A 100 100 0 0 1 100 12" fill="#050507" />
+        <circle r={74} fill="#121216" />
+        <circle r={56} fill="#2e3038" />
         <g transform={`rotate(${wheelRot})`}>
-          {[0, 72, 144, 216, 288].map((a) => (
-            <rect key={a} x={-5} y={-42} width={10} height={36} rx={4} fill="#5e6370" transform={`rotate(${a})`} />
+          {Array.from({ length: 10 }).map((_, i) => (
+            <path key={i} d="M -3 -12 L -7 -54 L 7 -54 L 3 -12 Z" fill="#9aa0ad" transform={`rotate(${i * 36})`} />
           ))}
         </g>
-        <circle r={12} fill="#3d404a" />
+        <circle r={54} fill="none" stroke="#6f7480" strokeWidth={3} />
+        <circle r={13} fill="#1d1e24" stroke="#9aa0ad" strokeWidth={2} />
       </g>
     ))}
   </g>

@@ -427,6 +427,7 @@ export const Character: React.FC<Props> = (p) => {
         {!skirt && <path d={`M ${-hip} -282 L ${hip} -282 L ${hip} -262 L ${-hip} -262 Z`} fill={shadeOf(o.bottom)} />}
         {/* boyun + kafa */}
         <rect x={-17} y={-478} width={34} height={30} fill={shadeOf(d.skin, 0.93)} />
+        {"turtleneck" in o && o.turtleneck && <rect x={-21} y={-482} width={42} height={36} rx={10} fill={o.top} />}
         <ellipse cx={-76} cy={-540} rx={10} ry={15} fill={d.skin} />
         <ellipse cx={0} cy={-548} rx={78} ry={88} fill={d.skin} />
         <g transform="translate(6,0)">

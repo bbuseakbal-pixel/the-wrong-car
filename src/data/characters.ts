@@ -12,7 +12,7 @@ export type CharacterDesign = {
   eyes: string;
   height: number; // 1 = 640px
   build: "slim" | "athletic" | "regular";
-  day: { top: string; topDetail?: string; jacket?: string; bottom: string; shoes: string; skirt?: boolean };
+  day: { top: string; topDetail?: string; jacket?: string; bottom: string; shoes: string; skirt?: boolean; turtleneck?: boolean };
   party: { top: string; topDetail?: string; jacket?: string; bottom: string; shoes: string; dress?: boolean; skirt?: boolean };
   /**
    * İsteğe bağlı: kendi karakter görselini kullanmak için
@@ -33,7 +33,7 @@ export const CHARACTERS: Record<CharId, CharacterDesign> = {
     eyes: "#7a8b3c", // ela
     height: 0.95,
     build: "slim",
-    day: { top: "#f3e6d3", topDetail: "#e2cfb4", bottom: "#4a6fa5", shoes: "#ffffff" },
+    day: { top: "#fbfbf8", jacket: "#1c1b20", bottom: "#7fa6cf", shoes: "#ffffff" },
     party: { top: "#15131c", topDetail: "#2b2836", bottom: "#15131c", shoes: "#15131c", dress: true },
   },
   harry: {
@@ -46,34 +46,34 @@ export const CHARACTERS: Record<CharId, CharacterDesign> = {
     eyes: "#6f8aa3", // gri-mavi
     height: 1.08,
     build: "athletic",
-    day: { top: "#f4f4f4", jacket: "#18161b", bottom: "#2d3340", shoes: "#111111" },
+    day: { top: "#0e0e11", jacket: "#26252b", bottom: "#24262d", shoes: "#111111" },
     party: { top: "#141218", bottom: "#262c3a", shoes: "#111111" },
   },
   emma: {
     name: "Emma",
     color: "#ffc94d",
     skin: "#f9dcc7",
-    hair: "#f2cf73",
-    hairShade: "#d6a94b",
-    hairStyle: "ponytail",
+    hair: "#ecc97a",
+    hairShade: "#cfa75a",
+    hairStyle: "sleek",
     eyes: "#4d8fcc",
     height: 0.93,
     build: "slim",
-    day: { top: "#ff9ec4", topDetail: "#f27bab", bottom: "#ffffff", shoes: "#ff9ec4", skirt: true },
+    day: { top: "#fbfbf8", jacket: "#f3a9c6", bottom: "#8fb3d9", shoes: "#ffffff" },
     party: { top: "#ffd166", topDetail: "#f2b84b", bottom: "#1d1b26", shoes: "#ffd166", skirt: true },
   },
   olivia: {
     name: "Olivia",
     color: "#c77dff",
     skin: "#f7d9c9",
-    hair: "#f3ead8",
-    hairShade: "#d8cbb0",
+    hair: "#3b2a22",
+    hairShade: "#261a15",
     hairStyle: "sleek",
-    eyes: "#5a7d6b",
+    eyes: "#6f8f7c",
     height: 0.98,
     build: "slim",
-    day: { top: "#e8d7ff", topDetail: "#cdb4f5", bottom: "#ffffff", shoes: "#d4b8ff", skirt: true },
-    party: { top: "#b5179e", topDetail: "#8e1279", bottom: "#b5179e", shoes: "#f0e6ff", dress: true },
+    day: { top: "#101013", jacket: "#232228", bottom: "#141417", shoes: "#0c0c0e", turtleneck: true },
+    party: { top: "#6d1f3a", topDetail: "#561830", bottom: "#6d1f3a", shoes: "#1a1a1d", dress: true },
   },
   mom: {
     name: "Annem",
