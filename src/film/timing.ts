@@ -1,6 +1,7 @@
 import { FPS } from "../lib/fps";
 import { Line, SCENES, SHOTS, Shot } from "./shots";
 import { VO_DURS } from "./voTimingData";
+import { CLIP_DURS } from "./manifest";
 
 export const TITLE_SEC = 7;
 export const END_SEC = 9;
@@ -68,7 +69,8 @@ export const buildFilm = (): FilmTimeline => {
       }
       need = Math.max(need, c + 0.4);
     }
-    const dur = f(Math.max(shot.min ?? 2.2, need));
+    const clipSec = CLIP_DURS[shot.img] ?? 0;
+    const dur = f(Math.max(shot.min ?? 2.2, need, clipSec ? clipSec - 0.05 : 0));
     out.push({ shot, index, from: t, dur, lines, sceneStart: shot.scene !== prevScene });
     prevScene = shot.scene;
     t += dur;

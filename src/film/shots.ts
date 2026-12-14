@@ -37,6 +37,8 @@ export type Shot = {
   sms?: { from: "me" | "them"; text: string }[];
   note?: string; // ekranda sahne notu (italik)
   trans?: "cut" | "fade" | "whip" | "flash";
+  /** Klip varsa klibin kendi sesinin seviyesi (0 = sessiz). Verilmezse 0.5. Klip sesi varken sfx çalmaz. */
+  clipAudio?: number;
 };
 
 export type SceneMeta = { n: number; title: string; location: string; time: string; music: "campus" | "party" | "night"; grade: string };
@@ -68,7 +70,7 @@ const S = (scene: number, img: string, move: Move, lines: Line[] = [], o: Partia
 
 export const SHOTS: Shot[] = [
   // ───────────── SAHNE 1
-  S(1, "s1_aerial", "slowin", [], { min: 5, trans: "fade" }),
+  S(1, "s1_aerial", "slowin", [], { min: 5, trans: "fade", clipAudio: 0.25 }),
   S(1, "s1_gate", "in", [V("Yeni şehir. Yeni okul. Yeni insanlar. Yeni bir başlangıç...")], { min: 4 }),
   S(1, "s1_nina_cu", "slowin", [V("Filmlerde baştan başlamak hep çok kolay görünür. Yeni arkadaşlar, unutulmaz anılar... belki biraz da romantizm.")], { fx: ["sparkle"] }),
   S(1, "s1_bump", "punch", [N("Ay! Çok özür dilerim!", "panik, mahcup")], { fx: ["shake"], sfx: ["thud"], trans: "whip" }),
@@ -79,7 +81,7 @@ export const SHOTS: Shot[] = [
   S(2, "s2_cafe_wide", "right", [], { min: 3, trans: "fade" }),
   S(2, "s2_girls", "in", [L("girl1", "Harry bugün kampüste mi?", "heyecanlı fısıltı"), L("girl2", "Tabii ki. Arabasını az önce dışarıda gördüm."), L("girl1", "Aman Tanrım. Yemin ederim, o çocuk gerçek değil.", "hayran")]),
   S(2, "s2_nina_look", "still", [V("Bu üniversitede öğrendiğim ilk şey: Görünüşe göre kahveden daha önemli bir şey var. Ve adı... Harry.", "alaycı")]),
-  S(2, "s2_harry_enters", "slowin", [], { min: 3.5, sfx: ["whoosh"], note: "Harry Blackwood", fx: ["dreamy"] }),
+  S(2, "s2_harry_enters", "slowin", [], { min: 3.5, sfx: ["whoosh"], note: "Harry Blackwood", fx: ["dreamy"], clipAudio: 0.6 }),
   S(2, "s2_harry_friend", "in", [L("jake", "Yo, Harry!", "neşeli"), H("N'aber?", "rahat, havalı")]),
   S(2, "s2_nina_look", "in", [V("Tamam... vay.", "nefesi kesilmiş"), V("Hayır. Kesinlikle olmaz. İlk günümde dikkatimin dağılmasına izin vermeyeceğim.", "kendine kızar")], { focus: [0.5, 0.42] }),
 
@@ -90,7 +92,7 @@ export const SHOTS: Shot[] = [
   S(3, "s3_cup_hood", "in", [N("Ah, nihayet...", "telefonu arıyor"), N("Anne, açıyorum!", "telaşlı")], { fx: ["ring"], sfx: ["ring"] }),
   S(3, "s3_lights", "punch", [], { min: 1.8, fx: ["beep", "flash"], sfx: ["beep"], trans: "flash" }),
   S(3, "s3_nina_startle", "punch", [N("Ne?!", "irkilmiş"), N("Dur... bu benim arabam değil mi?", "kafası karışık")], { fx: ["shake"] }),
-  S(3, "s3_spill", "slowin", [], { min: 4.5, fx: ["slowmo"], sfx: ["splash"] }),
+  S(3, "s3_spill", "slowin", [], { min: 4.5, fx: ["slowmo"], sfx: ["splash"], clipAudio: 0.9 }),
   S(3, "s3_panic", "in", [N("HAYIR! HAYIR, HAYIR, HAYIR!", "panik, komik")], { sfx: ["gasp"] }),
   S(3, "s3_harry_walk", "in", [H("Lütfen bana arabamın üstündekinin kahve olmadığını söyle.", "sakin, derin, sinirli-eğlenmiş")]),
   S(3, "s3_nina_turn", "slowin", [N("Şey...", "yakalanmış")], { min: 2.5 }),

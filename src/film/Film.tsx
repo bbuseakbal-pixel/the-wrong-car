@@ -72,7 +72,9 @@ const Plate: React.FC<{ ts: TimedShot; l: number; grade: string }> = ({ ts, l, g
   const clip = CLIP_FILES[shot.img];
   const dreamy = shot.fx?.includes("dreamy");
   if (clip) {
-    return <OffthreadVideo src={staticFile(clip)} muted style={style} />;
+    const vol = shot.clipAudio ?? 0.5;
+    const clipStyle: React.CSSProperties = { ...style, transformOrigin: "50% 50%", transform: `translate(${shake.x / 19.2}%, ${shake.y / 10.8}%) scale(1.001)` };
+    return <OffthreadVideo src={staticFile(clip)} muted={vol === 0} volume={vol} style={clipStyle} />;
   }
   if (img) {
     return (
@@ -161,8 +163,8 @@ export const FilmLook: React.FC<{ frame: number; bars?: boolean }> = ({ frame, b
       <AbsoluteFill style={{ backgroundImage: `url(${staticFile("film-fx/grain.png")})`, backgroundPosition: `${ox}px ${oy}px`, opacity: 0.09, mixBlendMode: "overlay" }} />
       {bars && (
         <>
-          <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 132, background: "#000" }} />
-          <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 132, background: "#000" }} />
+          <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 104, background: "#000" }} />
+          <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 104, background: "#000" }} />
         </>
       )}
     </>
@@ -250,7 +252,7 @@ export const Film: React.FC = () => {
           )),
       )}
       {tl.shots.flatMap((s) =>
-        (s.shot.sfx ?? []).map((id, i) => (
+        (CLIP_FILES[s.shot.img] && (s.shot.clipAudio ?? 0.5) > 0 ? [] : s.shot.sfx ?? []).map((id, i) => (
           <Sequence key={`${s.shot.id}-${id}-${i}`} from={s.from} durationInFrames={240} layout="none">
             <Audio src={staticFile(`audio/sfx-${id}.wav`)} volume={0.6} />
           </Sequence>

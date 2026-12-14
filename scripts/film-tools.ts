@@ -83,7 +83,7 @@ if (cmd === "check") {
   const ids = new Set(IMAGES.map((i) => i.id));
   for (const s of SHOTS) if (!ids.has(s.img)) { console.log(`✗ ${s.id}: katalogda olmayan görsel ${s.img}`); bad++; }
   for (const i of IMAGES) if (!SHOTS.some((s) => s.img === i.id)) console.log(`! ${i.id}: hiçbir çekimde kullanılmıyor`);
-  const have = fs.existsSync("public/film") ? fs.readdirSync("public/film").map((f) => f.replace(/\.[^.]+$/, "")) : [];
+  const have = [..."public/film public/film/clips".split(" ").flatMap((d) => (fs.existsSync(d) ? fs.readdirSync(d) : [])).map((f) => f.replace(/\.[^.]+$/, ""))];
   const missing = IMAGES.filter((i) => !have.includes(i.id));
   const tl = buildFilm();
   console.log(`Çekim: ${SHOTS.length} · Görsel: ${IMAGES.length} (hazır ${IMAGES.length - missing.length}, eksik ${missing.length}) · Süre: ${mmss(tl.total)}`);
