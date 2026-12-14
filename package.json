@@ -8,12 +8,21 @@
     "render": "remotion render Episode01 out/the-wrong-car-ep01.mp4",
     "render:scene": "remotion render",
     "thumbnail": "remotion still Thumbnail out/thumbnail.png",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "film:manifest": "node scripts/film-manifest.mjs",
+    "film:check": "node scripts/film-manifest.mjs && tsx scripts/film-tools.ts check",
+    "film:prompts": "tsx scripts/film-tools.ts prompts",
+    "film:vo-sheet": "tsx scripts/film-tools.ts vo",
+    "film:vo": "tsx scripts/film-vo.ts && node scripts/film-manifest.mjs",
+    "film:studio": "node scripts/film-manifest.mjs && remotion studio",
+    "film:render": "node scripts/film-manifest.mjs && remotion render Film01 out/the-wrong-car-film-ep01.mp4",
+    "film:kapak": "node scripts/film-manifest.mjs && remotion still FilmKapak out/film-kapak.png"
   },
   "dependencies": {
     "@fontsource/caveat": "^5.3.1",
     "@fontsource/fredoka": "^5.3.1",
     "@fontsource/nunito": "^5.3.1",
+    "@fontsource/playfair-display": "^5.3.1",
     "@remotion/cli": "4.0.549",
     "react": "19.1.0",
     "react-dom": "19.1.0",
@@ -21,6 +30,7 @@
   },
   "devDependencies": {
     "@types/react": "19.1.8",
+    "tsx": "^4.23.16",
     "typescript": "5.8.3"
   }
 }

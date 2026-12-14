@@ -1,5 +1,31 @@
 # The Wrong Car — Bölüm 1: İlk Hata
 
+Bu repoda iki sürüm var:
+
+1. **Sinematik (fotogerçekçi) sürüm**: `Film01`: yapay zekâ ile üretilen fotogerçekçi görseller + kamera hareketleri, renk düzenlemesi, film greni, sinema bantları, altyazı, seslendirme. *(Ana sürüm.)*
+2. **Çizgi film sürümü**: `Episode01`: tamamen kodla çizilen vektör animasyon.
+
+## 🎬 Sinematik sürüm: iş akışı
+
+| Adım | Ne yapılır | Komut / dosya |
+|---|---|---|
+| 1 | Görselleri üret: her biri için hazır prompt var | **`PROMPTS.md`** (55 görsel) |
+| 2 | Görselleri `public/film/<ad>.jpg` olarak koy | ör. `public/film/s3_spill.jpg` |
+| 3 | *(İsteğe bağlı)* görselden-videoya klipleri koy | `public/film/clips/<ad>.mp4` |
+| 4 | Seslendirmeyi kaydet, `assets/vo_raw/` içine koy | **`SESLENDIRME.md`** (dosya adları burada) |
+| 5 | Seslendirmeyi işle (kırp, eşitle, zamanla) | `npm run film:vo` |
+| 6 | Eksikleri kontrol et | `npm run film:check` |
+| 7 | Önizle / render al | `npm run film:studio` · `npm run film:render` · `npm run film:kapak` |
+
+- Eksik görseller videoda açıklamalı **yer tutucu** ile gösterilir; kısmi hazırlıkla da render alınabilir.
+- Kaydı olmayan replikler **altyazıyla** sessiz gösterilir; kayıt gelince süreler otomatik ayarlanır.
+- Çekim listesi: `src/film/shots.ts` · Görsel kataloğu ve prompt'lar: `src/film/images.ts` · Karakter referansları: `references/`
+- Senaryo/çekim değişirse: `npm run film:prompts` ve `npm run film:vo-sheet` rehberleri yeniden üretir.
+
+---
+
+## Çizgi film sürümü
+
 Türkçe YouTube kanalı için **tamamen kodla** üretilen animasyonlu gençlik dizisi.
 [Remotion](https://www.remotion.dev) (React + TypeScript) ile **1920×1080, 60 fps MP4** olarak render alınır.
 

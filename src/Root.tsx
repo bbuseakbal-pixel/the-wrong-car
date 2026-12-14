@@ -5,9 +5,14 @@ import { EPISODE_01 } from "./data/episode01";
 import { SceneView, sceneDuration } from "./scenes/SceneView";
 import { EndCard, END_FRAMES, Thumbnail, TitleCard, TITLE_FRAMES } from "./scenes/Cards";
 import { FPS, H, W } from "./lib/theme";
+import { Film, FilmThumbnail, filmDuration } from "./film/Film";
 
 export const RemotionRoot: React.FC = () => (
   <>
+    {/* ── Sinematik (fotogerçekçi) sürüm */}
+    <Composition id="Film01" component={Film} durationInFrames={filmDuration()} fps={FPS} width={W} height={H} />
+    <Still id="FilmKapak" component={FilmThumbnail} width={W} height={H} />
+    {/* ── Çizgi film sürümü */}
     <Composition id="Episode01" component={Episode} durationInFrames={episodeLayout().total} fps={FPS} width={W} height={H} />
     <Composition id="Title" component={TitleCard} durationInFrames={TITLE_FRAMES} fps={FPS} width={W} height={H} />
     {EPISODE_01.map((s) => (
