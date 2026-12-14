@@ -4,6 +4,7 @@
 //   npx tsx scripts/film-tools.ts check     → doğrulama + eksik dosya listesi
 import fs from "node:fs";
 import { CHARACTER_BIBLE, IMAGES, STYLE } from "../src/film/images";
+import { CLIPS, TONE_EN } from "../src/film/clips";
 import { SCENES, SHOTS } from "../src/film/shots";
 import { buildFilm } from "../src/film/timing";
 import { FPS } from "../src/lib/fps";
@@ -92,4 +93,93 @@ if (cmd === "check") {
   const vo = fs.existsSync("assets/vo_raw") ? fs.readdirSync("assets/vo_raw").map((f) => f.replace(/\.[^.]+$/, "")) : [];
   console.log(`Seslendirme: ${lines.length} replik, kayıtlı ${lines.filter((l) => vo.includes(l)).length}`);
   process.exit(bad ? 1 : 0);
+}
+
+if (cmd === "video") {
+  const CAM: Record<string, string> = {
+    in: "slow push-in",
+    slowin: "very slow, subtle push-in",
+    out: "slow pull-back revealing the scene",
+    left: "slow lateral dolly to the left",
+    right: "slow lateral dolly to the right",
+    up: "slow tilt up",
+    down: "slow tilt down",
+    punch: "quick comedic snap zoom-in",
+    still: "static camera with subtle handheld movement",
+  };
+  const WHO: Record<string, string> = {
+    nina: "NINA",
+    harry: "HARRY",
+    emma: "EMMA",
+    olivia: "OLIVIA",
+    mom: "the mother",
+    jake: "JAKE (tall young man in a blue hoodie)",
+    student: "the young man in the green sweater",
+    girl1: "the young woman with the curly bun",
+    girl2: "the young woman with the ponytail",
+  };
+  const AMB: Record<number, string> = {
+    1: "morning campus ambience, birds, distant chatter, footsteps",
+    2: "busy cafeteria ambience, chatter, cutlery",
+    3: "quiet parking lot at sunset, distant cars, light breeze",
+    4: "café terrace ambience, cups, light street noise",
+    5: "school hallway ambience, lockers, footsteps, chatter",
+    6: "quiet dorm room in the evening",
+    7: "house party ambience, muffled music in the background, crowd chatter",
+    8: "quiet night street, crickets, distant muffled party music",
+  };
+  const REF: Record<string, string> = { nina: "references/nina.jpg", harry: "references/harry.jpg", emma: "references/emma.jpg", olivia: "references/olivia.jpg", car: "references/car.jpg" };
+  const out: string[] = [];
+  out.push("# THE WRONG CAR — Bölüm 1 · Flow Video Prompt'ları (Ingredients to Video)\n");
+  out.push("> Bu dosya otomatik üretilir (`npm run film:video-prompts`). Kaynak: `src/film/shots.ts` + `src/film/images.ts`.\n");
+  out.push(`Toplam **${CLIPS.length} klip** (her biri en fazla 8 sn). Konuşmalar klibin içinde, **Türkçe** olarak Flow tarafından seslendirilir.\n`);
+  out.push("## Flow'da her klip için\n");
+  out.push("1. **Ingredients to Video** modunu seç, 16:9, 8 sn, 1080p.");
+  out.push("2. Klibin altındaki **Ingredients** satırındaki referans görselleri ekle (en fazla 3).");
+  out.push("3. Kod kutusundaki prompt'u **aynen** yapıştır, üret.");
+  out.push("4. Beğendiğin sonucu klip adıyla indir (ör. `S3_05.mp4`) ve `public/film/clips/` klasörüne yükle.\n");
+  out.push("Sırayla gitmen gerekmez; eksik klipler videoda yer tutucuyla gösterilir. Altyazı, müzik, telefon ekranları, başlıklar ve geçişler montajda eklenir; **klipte yazı olmamalı**.\n");
+  out.push("## Flow uyarı verip üretmezse\n");
+  out.push("Sırayla dene:");
+  out.push("1. **Tekrar üret.** Filtre bazen rastgele takılır; aynı prompt ikinci denemede geçebilir.");
+  out.push("2. **Diyalog satırını sil**, sadece görüntüyü üret. O replik montajda altyazıyla gösterilir.");
+  out.push("3. **Ingredient'ı değiştir.** Gerçek fotoğrafa çok benzeyen yüzler \"tanınmış kişi\" filtresine takılabilir. Flow'da karakterin yeni bir referansını üret: *\"same person, full body, plain light-gray studio background\"*.");
+  out.push("4. **Style satırını sil** ve prompt'u kısalt.");
+  out.push("5. Olmazsa **klip adını ve uyarı metnini bana yaz**, o prompt'u yeniden yazarım.\n");
+  out.push("Prompt'larda yaş, marka adı, alkol, şiddet çağrışımlı kelime **yok**; bunları eklememeye dikkat et (ör. \"19 years old\", \"girl\", \"teen\", \"Range Rover\", \"beer\").\n");
+  let sc = 0;
+  for (const c of CLIPS) {
+    if (c.scene !== sc) {
+      sc = c.scene;
+      const m = SCENES.find((x) => x.n === sc)!;
+      const n = CLIPS.filter((x) => x.scene === sc).length;
+      out.push(`\n## Sahne ${sc} — ${m.title} (${m.location}, ${m.time}) · ${n} klip\n`);
+    }
+    const im = IMAGES.find((i) => i.id === c.img)!;
+    const vis = new Set<string>(im.chars);
+    const ing = im.chars.slice(0, 3);
+    const names = ing.filter((x) => x !== "car").map((x) => `${WHO[x]} is the person in the ${x} reference image.`);
+    if (ing.includes("car")) names.push("THE CAR is the black SUV in the car reference image.");
+    const dlg = (c.lines ?? []).map((l) => {
+      const tone = l.tone ? TONE_EN[l.tone] ?? l.tone : "natural";
+      if (l.vo) return `Voice-over, NINA's inner thoughts (her lips do not move), in Turkish, ${tone}: "${l.text}"`;
+      const onScreen = vis.has(l.who) || !["nina", "harry", "emma", "olivia"].includes(l.who);
+      return `${WHO[l.who]} ${onScreen ? "says" : "speaks off-screen"} in Turkish, ${tone}: "${l.text}"`;
+    });
+    const prompt = [
+      `Shot: ${im.prompt}`,
+      names.length ? `Characters: ${names.join(" ")}` : "",
+      `Camera: ${CAM[c.move ?? "still"]}.`,
+      dlg.length ? `Dialogue (Turkish, natural lip-sync):\n${dlg.join("\n")}` : "No dialogue.",
+      `Audio: ${AMB[c.scene]}. No background music.`,
+      "Style: photorealistic cinematic film look, 35mm anamorphic lens, shallow depth of field, natural film grain, 16:9. No subtitles, no on-screen text, no logos.",
+    ]
+      .filter(Boolean)
+      .join("\n");
+    out.push(`### \`${c.clipId}.mp4\`${c.parts > 1 ? ` (parça ${c.part + 1}/${c.parts})` : ""} — ${im.tr}`);
+    out.push(`Ingredients: ${ing.length ? ing.map((x) => `\`${REF[x]}\``).join(" + ") : "— (referanssız)"}${(c.lines ?? []).length ? ` · Replik: ${(c.lines ?? []).length}` : ""}\n`);
+    out.push("```\n" + prompt + "\n```\n");
+  }
+  fs.writeFileSync("VIDEO_PROMPTS.md", out.join("\n"));
+  console.log(`VIDEO_PROMPTS.md yazıldı (${CLIPS.length} klip).`);
 }

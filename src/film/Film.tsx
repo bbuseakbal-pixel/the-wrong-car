@@ -69,10 +69,10 @@ const Plate: React.FC<{ ts: TimedShot; l: number; grade: string }> = ({ ts, l, g
     filter: `${grade} brightness(${beep})${slow ? " saturate(1.15) contrast(1.08)" : ""}`,
   };
   const img = IMAGE_FILES[shot.img];
-  const clip = CLIP_FILES[shot.img];
+  const clip = ts.clip ? CLIP_FILES[ts.clip] : undefined;
   const dreamy = shot.fx?.includes("dreamy");
   if (clip) {
-    const vol = shot.clipAudio ?? 0.5;
+    const vol = ts.speaks ? 1 : shot.clipAudio ?? 0.5;
     const clipStyle: React.CSSProperties = { ...style, transformOrigin: "50% 50%", transform: `translate(${shake.x / 19.2}%, ${shake.y / 10.8}%) scale(1.001)` };
     return <OffthreadVideo src={staticFile(clip)} muted={vol === 0} volume={vol} style={clipStyle} />;
   }
@@ -91,7 +91,7 @@ const Plate: React.FC<{ ts: TimedShot; l: number; grade: string }> = ({ ts, l, g
       <div style={{ textAlign: "center", color: "#fff", maxWidth: 1300 }}>
         <div style={{ fontFamily: body, fontWeight: 800, fontSize: 26, letterSpacing: 6, opacity: 0.5 }}>GÖRSEL BEKLENİYOR · public/film/{shot.img}.jpg</div>
         <div style={{ fontFamily: serif, fontWeight: 700, fontSize: 64, marginTop: 16 }}>{spec?.tr ?? shot.img}</div>
-        <div style={{ fontFamily: body, fontWeight: 700, fontSize: 26, marginTop: 14, opacity: 0.45 }}>{shot.id} · {shot.move ?? "still"}</div>
+        <div style={{ fontFamily: body, fontWeight: 700, fontSize: 26, marginTop: 14, opacity: 0.45 }}>KLİP: public/film/clips/{shot.clipId}.mp4 · {shot.move ?? "still"}</div>
       </div>
     </AbsoluteFill>
   );
@@ -244,7 +244,7 @@ export const Film: React.FC = () => {
       {/* ── Ses: seslendirme, efektler, müzik */}
       {tl.shots.flatMap((s) =>
         s.lines
-          .filter((x) => VO_FILES[x.key])
+          .filter((x) => !s.speaks && VO_FILES[x.key])
           .map((x) => (
             <Sequence key={x.key} from={s.from + x.start} durationInFrames={x.dur + 30} layout="none">
               <Audio src={staticFile(VO_FILES[x.key])} />
@@ -252,8 +252,8 @@ export const Film: React.FC = () => {
           )),
       )}
       {tl.shots.flatMap((s) =>
-        (CLIP_FILES[s.shot.img] && (s.shot.clipAudio ?? 0.5) > 0 ? [] : s.shot.sfx ?? []).map((id, i) => (
-          <Sequence key={`${s.shot.id}-${id}-${i}`} from={s.from} durationInFrames={240} layout="none">
+        (s.clip && (s.speaks || (s.shot.clipAudio ?? 0.5) > 0) ? [] : s.shot.sfx ?? []).map((id, i) => (
+          <Sequence key={`${s.shot.clipId}-${id}-${i}`} from={s.from} durationInFrames={240} layout="none">
             <Audio src={staticFile(`audio/sfx-${id}.wav`)} volume={0.6} />
           </Sequence>
         )),
@@ -270,7 +270,7 @@ export const Film: React.FC = () => {
 
 const MusicBed: React.FC<{ tl: ReturnType<typeof buildFilm> }> = ({ tl }) => {
   // VO varken müziği kıs
-  const voWindows = tl.shots.flatMap((s) => s.lines.filter((x) => VO_FILES[x.key]).map((x) => [s.from + x.start, s.from + x.start + x.dur]));
+  const voWindows = tl.shots.flatMap((s) => s.lines.filter((x) => s.speaks || VO_FILES[x.key]).map((x) => [s.from + x.start, s.from + x.start + x.dur]));
   const blocks: { id: string; from: number; to: number }[] = [{ id: "night", from: 0, to: tl.titleFrames }];
   for (const r of tl.sceneRanges) {
     const id = SCENES.find((s) => s.n === r.n)!.music;

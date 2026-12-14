@@ -16,7 +16,8 @@
     "film:vo": "tsx scripts/film-vo.ts && node scripts/film-manifest.mjs",
     "film:studio": "node scripts/film-manifest.mjs && remotion studio",
     "film:render": "node scripts/film-manifest.mjs && remotion render Film01 out/the-wrong-car-film-ep01.mp4",
-    "film:kapak": "node scripts/film-manifest.mjs && remotion still FilmKapak out/film-kapak.png"
+    "film:kapak": "node scripts/film-manifest.mjs && remotion still FilmKapak out/film-kapak.png",
+    "film:video-prompts": "tsx scripts/film-tools.ts video"
   },
   "dependencies": {
     "@fontsource/caveat": "^5.3.1",

@@ -98,3 +98,10 @@ Süreler metin uzunluğundan otomatik hesaplanır; `dur` (saniye) ile elle veril
 2. `src/data/characters.ts` içinde ilgili karaktere `image: "nina.png"` ekle.
 
 Görsel verilen karakter vektör çizim yerine o görselle gösterilir (konuşurken/yürürken hafif animasyonlu).
+
+## Flow ile direkt video (Ingredients to Video)
+
+`VIDEO_PROMPTS.md` — 136 klibin her biri için Flow'a yapıştırılacak hazır prompt (Türkçe konuşmalı, filtre dostu).
+Üretilen klibi prompt başlığındaki adla (`S3_05.mp4` gibi) `public/film/clips/` klasörüne yükle;
+`npm run film:manifest` sonrası film motoru klibi kendi sesiyle oynatır, altyazıyı klibe yayar.
+Prompt'ları yeniden üretmek için: `npm run film:video-prompts`.
