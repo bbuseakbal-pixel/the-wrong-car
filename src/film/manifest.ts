@@ -1,5 +1,7 @@
 // OTOMATİK ÜRETİLİR — scripts/film-manifest.mjs (npm run film:manifest)
-export const IMAGE_FILES: Record<string, string> = {};
+export const IMAGE_FILES: Record<string, string> = {
+  "s3_lot_wide": "film/s3_lot_wide.jpg"
+};
 export const CLIP_FILES: Record<string, string> = {
   "s1_aerial": "film/clips/s1_aerial.mp4",
   "s2_harry_enters": "film/clips/s2_harry_enters.mp4",
