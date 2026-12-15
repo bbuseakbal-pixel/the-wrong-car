@@ -5,7 +5,7 @@ import { EPISODE_01 } from "./data/episode01";
 import { SceneView, sceneDuration } from "./scenes/SceneView";
 import { EndCard, END_FRAMES, Thumbnail, TitleCard, TITLE_FRAMES } from "./scenes/Cards";
 import { FPS, H, W } from "./lib/theme";
-import { ChannelBanner, ChannelLogo } from "./scenes/Branding";
+import { ChannelBanner, ChannelLogo, Episode1Cover } from "./scenes/Branding";
 import { Film, FilmThumbnail, filmDuration } from "./film/Film";
 
 export const RemotionRoot: React.FC = () => (
@@ -32,6 +32,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id="Thumbnail" component={Thumbnail} width={W} height={H} />
     {/* ── YouTube kanal görselleri */}
     <Still id="KanalLogo" component={ChannelLogo} width={800} height={800} />
+    <Still id="Bolum1Kapak" component={Episode1Cover} width={W} height={H} />
     <Still id="KanalBanner" component={ChannelBanner} width={2560} height={1440} />
   </>
 );

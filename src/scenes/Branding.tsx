@@ -2,6 +2,7 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { Character } from "../components/Character";
+import { Car } from "../components/Car";
 import { CoffeeCup } from "../components/Props";
 import { body, display, hand } from "../lib/theme";
 
@@ -136,6 +137,54 @@ export const ChannelBanner: React.FC = () => (
       >
         Yeni bölümler her hafta
       </div>
+    </div>
+  </AbsoluteFill>
+);
+
+/** Bölüm 1 YouTube kapağı (1920x1080). Sağ alt köşe (süre etiketi) boş bırakıldı. */
+export const Episode1Cover: React.FC = () => (
+  <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, #ffb38a 0%, #f06a7c 45%, #4b2e6e 100%)" }}>
+    <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
+      <Sparkles w={1920} h={1080} n={26} seed={2} />
+      {/* ışık patlaması */}
+      {Array.from({ length: 14 }).map((_, i) => {
+        const a = (i / 14) * Math.PI * 2;
+        return (
+          <path
+            key={i}
+            d={`M 980 640 L ${980 + Math.cos(a) * 1400} ${640 + Math.sin(a) * 1400} L ${980 + Math.cos(a + 0.12) * 1400} ${640 + Math.sin(a + 0.12) * 1400} Z`}
+            fill="#fff"
+            opacity={0.07}
+          />
+        );
+      })}
+      <g transform="translate(1060,1130) scale(1.25)">
+        <Car lights={1} />
+        <ellipse cx={-250} cy={-233} rx={120} ry={10} fill="#6f4e37" />
+        <g transform="translate(-230,-236)"><CoffeeCup scale={1.4} tilt={-95} /></g>
+        {/* sıçrayan kahve */}
+        {[[-300, -270, 9], [-330, -300, 6], [-200, -285, 7], [-170, -310, 5], [-360, -260, 5]].map(([x, y, r], i) => (
+          <circle key={i} cx={x} cy={y} r={r} fill="#8a5a3c" />
+        ))}
+      </g>
+      <g transform="translate(430,1560) scale(2.05)">
+        <Character id="nina" frame={0} mood="shocked" moodSince={-999} outfit="day" hold="none" facing="right" walking={false} seated={false} talking={0.9} gesture={false} />
+      </g>
+      <g transform="translate(1640,1520) scale(1.95)">
+        <Character id="harry" frame={0} mood="smug" moodSince={-999} outfit="day" hold="none" facing="left" walking={false} seated={false} talking={0} gesture={false} />
+      </g>
+    </svg>
+    {/* Başlık */}
+    <div style={{ position: "absolute", top: 40, left: 0, right: 0, textAlign: "center", fontFamily: display, fontWeight: 700, fontSize: 190, lineHeight: 0.9, color: cream, textShadow: `0 14px 0 ${ink}`, transform: "rotate(-3deg)" }}>
+      YANLIŞ<br /><span style={{ color: gold }}>ARABA!</span>
+    </div>
+    {/* Harry'nin konuşma balonu */}
+    <div style={{ position: "absolute", top: 560, left: 1270, fontFamily: display, fontWeight: 700, fontSize: 64, color: ink, background: cream, padding: "14px 34px", borderRadius: 40, boxShadow: `0 8px 0 ${ink}`, transform: "rotate(4deg)" }}>
+      Kahve Kız?! ☕
+    </div>
+    {/* Bölüm etiketi */}
+    <div style={{ position: "absolute", top: 40, left: 40, fontFamily: body, fontWeight: 800, fontSize: 46, color: ink, background: gold, padding: "8px 30px", borderRadius: 999, boxShadow: `0 6px 0 ${ink}` }}>
+      Bölüm 1
     </div>
   </AbsoluteFill>
 );
