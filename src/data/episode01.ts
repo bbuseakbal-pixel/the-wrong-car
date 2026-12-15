@@ -145,7 +145,7 @@ export const EPISODE_01: SceneDef[] = [
       { k: "line", who: "nina", text: "Benimki sandım!", mood: "annoyed" },
       { k: "line", who: "harry", text: "Gerçekten mi?", mood: "smug" },
       { k: "line", who: "nina", text: "Evet!", mood: "angry" },
-      { k: "line", who: "harry", text: "Senin de siyah bir Range Rover'ın mı var?", mood: "smug" },
+      { k: "line", who: "harry", text: "Senin de siyah bir araban mı var?", mood: "smug" },
       { k: "line", who: "nina", text: "Yani, hayır, ama—", mood: "embarrassed" },
       { k: "line", who: "harry", text: "Ama?", mood: "smug" },
       { k: "line", who: "nina", text: "İşimi hiç kolaylaştırmıyorsun.", mood: "annoyed" },
