@@ -213,7 +213,7 @@ export const EPISODE_01: SceneDef[] = [
       { k: "act", dur: 1.8, cam: { x: 900, zoom: 1.1 } },
       { k: "line", who: "emma", text: "Selam! Burası dolu mu?", mood: "happy" },
       { k: "set", who: "nina", mood: "neutral" },
-      { k: "line", who: "nina", text: "Hayır, buyur otur.", mood: "happy" },
+      { k: "line", who: "nina", text: "Hayır, oturabilirsin.", mood: "happy" },
       { k: "set", who: "emma", x: 1040, seated: true },
       { k: "act", dur: 1.0 },
       { k: "line", who: "emma", text: "Yenisin, değil mi?", mood: "curious" },
