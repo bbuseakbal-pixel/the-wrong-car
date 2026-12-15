@@ -7,7 +7,7 @@ import { PropsBack, PropsFront, ScreenFx } from "../components/SceneProps";
 import { CHARACTERS } from "../data/characters";
 import { CharId, SceneDef } from "../data/types";
 import { FLOOR, H, W } from "../lib/theme";
-import { SceneTimeline, buildTimeline, camTarget, charAt, easeInOut, fxProgress } from "../lib/timeline";
+import { SceneTimeline, VO_LEAD, buildTimeline, camTarget, charAt, easeInOut, fxProgress } from "../lib/timeline";
 
 type CamV = { x: number; y: number; zoom: number };
 const CAM_T = 50;
@@ -83,9 +83,9 @@ export const SceneView: React.FC<{ scene: SceneDef }> = ({ scene }) => {
     let talking = 0;
     let gesture = false;
     if (curActive && curActive.beat.k === "line" && curActive.beat.who === id) {
-      const local = frame - curActive.start;
-      const talkDur = curActive.beat.text.length * 1.4 + 6;
-      if (local < talkDur) talking = Math.max(0, Math.sin(local * 0.55)) * 0.85 + 0.1;
+      const local = frame - curActive.start - (curActive.vo ? VO_LEAD : 0);
+      const talkDur = curActive.vo ? curActive.vo.frames - 4 : curActive.beat.text.length * 1.4 + 6;
+      if (local >= 0 && local < talkDur) talking = Math.max(0, Math.sin(local * 0.55)) * 0.85 + 0.1;
       gesture = curActive.beat.text.length > 28 && curActive.index % 2 === 0;
     }
     if (id === "nina" && wiping) gesture = true;
@@ -183,6 +183,15 @@ export const SceneView: React.FC<{ scene: SceneDef }> = ({ scene }) => {
       )}
 
       <LocationChip n={scene.number} title={scene.title} location={scene.location} time={scene.time} frame={frame} />
+
+      {/* Seslendirme */}
+      {tl.beats.map((b) =>
+        b.vo ? (
+          <Sequence key={`vo-${b.vo.id}`} from={b.start + VO_LEAD} durationInFrames={b.vo.frames + 6} layout="none">
+            <Audio src={staticFile(`audio/vo/${b.vo.id}.wav`)} volume={1} />
+          </Sequence>
+        ) : null,
+      )}
 
       {/* Ses efektleri */}
       {tl.sfx.map((s, i) => (

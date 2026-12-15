@@ -1,6 +1,11 @@
 import { Beat, Cam, CharId, CharState, FxId, SceneDef, SfxId } from "../data/types";
 import { CHARACTERS } from "../data/characters";
 import { FPS } from "./theme";
+import { VO_DURATIONS } from "../data/voDurations";
+
+/** Seslendirme: replik sesinin başlamadan önceki küçük boşluğu ve sonrasındaki nefes payı. */
+export const VO_LEAD = 4;
+const VO_TAIL = Math.round(0.45 * FPS);
 
 /** Okuma hızı: Türkçe altyazı için rahat bir tempo. */
 const PACE = 1.0;
@@ -22,7 +27,14 @@ export const beatFrames = (b: Beat): number => {
   return Math.round(1.5 * FPS);
 };
 
-export type TimedBeat = { beat: Beat; index: number; start: number; end: number };
+export type TimedBeat = {
+  beat: Beat;
+  index: number;
+  start: number;
+  end: number;
+  /** Seslendirme dosyası (public/audio/vo/<id>.wav) ve süresi (kare). */
+  vo?: { id: string; frames: number };
+};
 
 export type CharTrack = {
   /** Konum değişimlerinin zaman çizelgesi. */
@@ -71,6 +83,7 @@ export const buildTimeline = (scene: SceneDef): SceneTimeline => {
   });
 
   let t = SCENE_INTRO;
+  let voN = 0;
   let pendingWalk = 0; // set beat'leri yürümeyi tetiklerse bir sonraki beat en az bu kadar sürer
 
   scene.beats.forEach((beat, index) => {
@@ -104,6 +117,17 @@ export const buildTimeline = (scene: SceneDef): SceneTimeline => {
       return;
     }
     let d = beatFrames(beat);
+    let vo: TimedBeat["vo"];
+    if ((beat.k === "line" || beat.k === "vo") && beat.text) {
+      voN++;
+      const id = `S${scene.number}_${String(voN).padStart(2, "0")}`;
+      const sec = VO_DURATIONS[id];
+      if (sec != null) {
+        const frames = Math.ceil(sec * FPS);
+        vo = { id, frames };
+        d = Math.max(VO_LEAD + frames + VO_TAIL, Math.round(1.1 * FPS));
+      }
+    }
     if (pendingWalk && beat.k === "act") d = Math.max(d, pendingWalk);
     pendingWalk = 0;
     if (beat.k === "line" && beat.mood && state[beat.who]) {
@@ -120,7 +144,7 @@ export const buildTimeline = (scene: SceneDef): SceneTimeline => {
       sms.push({ at: t, from: beat.from, text: beat.text, thread });
       sfx.push({ id: beat.from === "me" ? "send" : "pop", at: t });
     }
-    beats.push({ beat, index, start: t, end: t + d });
+    beats.push({ beat, index, start: t, end: t + d, vo });
     t += d;
   });
 

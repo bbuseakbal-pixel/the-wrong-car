@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Audio, interpolate, Series, Sequence, staticFile } from "remotion";
 import { EPISODE_01 } from "./data/episode01";
 import { SceneView, sceneDuration } from "./scenes/SceneView";
+import { buildTimeline, VO_LEAD } from "./lib/timeline";
 import { EndCard, END_FRAMES, TitleCard, TITLE_FRAMES } from "./scenes/Cards";
 
 export const episodeLayout = () => {
@@ -15,16 +16,47 @@ export const episodeLayout = () => {
   return { scenes, total: t + END_FRAMES };
 };
 
-const Music: React.FC<{ id: string; dur: number }> = ({ id, dur }) => (
+/** Konuşma aralıkları (bölüm karesi). Müzik bu aralıklarda kısılır. */
+const speechSpans = (scenes: ReturnType<typeof episodeLayout>["scenes"]) => {
+  const out: [number, number][] = [];
+  for (const s of scenes) {
+    for (const b of buildTimeline(s.scene).beats) {
+      if (b.vo) out.push([s.from + b.start + VO_LEAD, s.from + b.start + VO_LEAD + b.vo.frames]);
+    }
+  }
+  return out;
+};
+
+const MUSIC_VOL = 0.3;
+const DUCK_VOL = 0.11;
+const DUCK_RAMP = 10;
+
+const duckAt = (spans: [number, number][], g: number) => {
+  // 0 = tam müzik, 1 = tamamen kısılmış
+  let k = 0;
+  for (const [a, b] of spans) {
+    if (g < a - DUCK_RAMP || g > b + DUCK_RAMP * 2) continue;
+    const v = g < a ? 1 - (a - g) / DUCK_RAMP : g > b ? 1 - (g - b) / (DUCK_RAMP * 2) : 1;
+    if (v > k) k = v;
+  }
+  return k;
+};
+
+const Music: React.FC<{ id: string; dur: number; from: number; spans: [number, number][] }> = ({ id, dur, from, spans }) => (
   <Audio
     src={staticFile(`audio/music-${id}.wav`)}
     loop
-    volume={(f) => interpolate(f, [0, 45, dur - 45, dur], [0, 0.32, 0.32, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
+    volume={(f) => {
+      const env = interpolate(f, [0, 45, dur - 45, dur], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+      const k = duckAt(spans, from + f);
+      return env * (MUSIC_VOL + (DUCK_VOL - MUSIC_VOL) * k);
+    }}
   />
 );
 
 export const Episode: React.FC = () => {
   const { scenes, total } = episodeLayout();
+  const spans = React.useMemo(() => speechSpans(scenes), [scenes.length]);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Series>
@@ -51,7 +83,7 @@ export const Episode: React.FC = () => {
         blocks.push({ id: "campus", from: total - END_FRAMES, dur: END_FRAMES });
         return blocks.map((b, i) => (
           <Sequence key={i} from={b.from} durationInFrames={b.dur}>
-            <Music id={b.id} dur={b.dur} />
+            <Music id={b.id} dur={b.dur} from={b.from} spans={spans} />
           </Sequence>
         ));
       })()}

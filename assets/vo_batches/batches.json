@@ -1,0 +1,584 @@
+[
+ {
+  "id": "B01",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S1_01",
+   "S1_02",
+   "S1_03",
+   "S1_05",
+   "S1_06"
+  ],
+  "prompt": "[inner thoughts, soft and intimate] [dreamy, softly] Yeni şehir. Yeni okul. Yeni insanlar. Yeni bir başlangıç... [long pause] [inner thoughts, soft and intimate] [cheerful] Filmlerde baştan başlamak hep çok kolay görünür. Yeni arkadaşlar, unutulmaz anılar... belki biraz da romantizm. [long pause] [embarrassed, flustered] Ay! Çok özür dilerim! [long pause] [embarrassed, flustered] İlk gün. Daha şimdiden insanlara çarpıyorum. Harika bir başlangıç. [long pause] [inner thoughts, soft and intimate] [cheerful] Tamam Nina. Nefes al. Sadece bir üniversite. Bunu yapabilirsin.",
+  "cuts": [
+   5.7,
+   14.4,
+   17.1,
+   23.0
+  ]
+ },
+ {
+  "id": "B02",
+  "voice": "iT6b0cLRmfeArLHAi7jr",
+  "files": [
+   "S1_04"
+  ],
+  "prompt": "[natural] Sorun değil."
+ },
+ {
+  "id": "B03",
+  "voice": "yLicw52DLpAN2Snhr13z",
+  "files": [
+   "S2_01",
+   "S2_03"
+  ],
+  "prompt": "[curious] Harry bugün kampüste mi? [long pause] [dreamy, softly] Aman Tanrım. Yemin ederim, o çocuk gerçek değil.",
+  "cuts": [
+   1.95
+  ]
+ },
+ {
+  "id": "B04",
+  "voice": "ZhrIHPNLdQmOQi3cbKBI",
+  "files": [
+   "S2_02"
+  ],
+  "prompt": "[cheerful] Tabii ki. Arabasını az önce dışarıda gördüm."
+ },
+ {
+  "id": "B05",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S2_04",
+   "S2_07",
+   "S2_08"
+  ],
+  "prompt": "[inner thoughts, soft and intimate] [smug, teasing] Bu üniversitede öğrendiğim ilk şey: Görünüşe göre kahveden daha önemli bir şey var. Ve adı... Harry. [long pause] [inner thoughts, soft and intimate] [dreamy, softly] Tamam... vay. [long pause] [inner thoughts, soft and intimate] [annoyed] Hayır. Kesinlikle olmaz. İlk günümde dikkatimin dağılmasına izin vermeyeceğim.",
+  "cuts": [
+   7.9,
+   10.0
+  ]
+ },
+ {
+  "id": "B06",
+  "voice": "BYEWHFyDLw2N4T4XAVh8",
+  "files": [
+   "S2_05"
+  ],
+  "prompt": "[cheerful] Yo, Harry!"
+ },
+ {
+  "id": "B07",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "S2_06"
+  ],
+  "prompt": "[smug, teasing] N'aber?"
+ },
+ {
+  "id": "B08",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S3_01",
+   "S3_02",
+   "S3_03",
+   "S3_04",
+   "S3_05",
+   "S3_06",
+   "S3_08",
+   "S3_10",
+   "S3_12"
+  ],
+  "prompt": "[inner thoughts, soft and intimate] [cheerful] Ve nihayet... ilk gün bitti. Hayatta kaldım. Kendimi pek rezil etmedim. Buna başarı derim. [long pause] [cheerful] Ah, nihayet... [long pause] [annoyed] Anne, açıyorum! [long pause] [shocked] Ne?! [long pause] [curious] Dur... bu benim arabam değil mi? [long pause] [shocked] HAYIR! HAYIR, HAYIR, HAYIR! [long pause] [embarrassed, flustered] Şey... [long pause] [embarrassed, flustered] Sanırım ufak bir yanlış anlaşılma oldu. [long pause] [cheerful] Her şeyden önce... merhaba.",
+  "cuts": [
+   7.05,
+   9.3,
+   11.4,
+   12.6,
+   15.05,
+   17.55,
+   19.15,
+   21.95
+  ]
+ },
+ {
+  "id": "B09",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S3_14",
+   "S3_16",
+   "S3_18",
+   "S3_20",
+   "S3_22",
+   "S3_24",
+   "S3_26",
+   "S3_28",
+   "S3_30"
+  ],
+  "prompt": "[annoyed] Benimki sandım! [long pause] [angry] Evet! [long pause] [embarrassed, flustered] Yani, hayır, ama— [long pause] [annoyed] İşimi hiç kolaylaştırmıyorsun. [long pause] [sad] Bak, özür dilerim. Kazaydı. [long pause] [annoyed] Tanrım, ne kadar dramatiksin. [long pause] [angry] Özür diledim dedim ya! [long pause] [annoyed] Neden? [long pause] [annoyed] İnanılmazsın.",
+  "cuts": [
+   1.4,
+   3.15,
+   6.2,
+   9.4,
+   12.65,
+   15.6,
+   17.85,
+   19.0
+  ]
+ },
+ {
+  "id": "B10",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S3_32",
+   "S3_34",
+   "S3_36",
+   "S3_38",
+   "S3_40",
+   "S3_43",
+   "S3_44"
+  ],
+  "prompt": "[curious] Ne? [long pause] [smug, teasing] Sormadım. [long pause] [natural] Nina. [long pause] [annoyed] Bir dahaki sefere de kahvemi senin saçma derecede pahalı arabana bırakmamaya dikkat ederim. Mutlu musun? [long pause] [smug, teasing] İyi geceler, Bay Araba Sahibi. [long pause] [annoyed] İnanılmaz. Resmen bu şehirdeki en sinir bozucu çocukla tanıştım. [long pause] [sad] Ve şimdi annemi aramam lazım. Mükemmel.",
+  "cuts": [
+   0.9,
+   3.6,
+   5.2,
+   11.9,
+   15.1,
+   20.75
+  ]
+ },
+ {
+  "id": "B11",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "S3_07",
+   "S3_09",
+   "S3_11",
+   "S3_13",
+   "S3_15",
+   "S3_17",
+   "S3_19",
+   "S3_21",
+   "S3_23"
+  ],
+  "prompt": "[annoyed] Lütfen bana arabamın üstündekinin kahve olmadığını söyle. [long pause] [smug, teasing] Şey? [long pause] [smug, teasing] \"Yanlış anlaşılma\" kısmını gerçekten merak ediyorum. [long pause] [smug, teasing] Merhaba. Şimdi, arabamı neden kahveyle vaftiz ettiğini açıklar mısın? [long pause] [smug, teasing] Gerçekten mi? [long pause] [smug, teasing] Senin de siyah bir araban mı var? [long pause] [smug, teasing] Ama? [long pause] [smug, teasing] İlginç. Yani senin işini kolaylaştırmam mı gerekiyor? [long pause] [smug, teasing] Umarım kahveyi beğenmişsindir. Pahalıya benziyor.",
+  "cuts": [
+   3.5,
+   5.2,
+   9.6,
+   14.2,
+   15.9,
+   18.1,
+   19.2,
+   23.45
+  ]
+ },
+ {
+  "id": "B12",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "S3_25",
+   "S3_27",
+   "S3_29",
+   "S3_31",
+   "S3_33",
+   "S3_35",
+   "S3_37",
+   "S3_39",
+   "S3_41"
+  ],
+  "prompt": "[smug, teasing] Sen de başkalarının arabasına kahve bırakmakta oldukça rahatsın. [long pause] [curious] Adın ne? [long pause] [smug, teasing] Arabama saldıran kişinin adını bilmek isterim. [long pause] [smug, teasing] Harry. [long pause] [cheerful] Adım. Harry. [long pause] [smug, teasing] Peki senin adın? [long pause] [smug, teasing] Pekâlâ Nina... bir dahaki sefere süslemeye başlamadan önce arabanın senin olduğundan emin ol. [long pause] [smug, teasing] İyi geceler, Nina. [long pause] [smug, teasing] Ha, bu arada...",
+  "cuts": [
+   4.2,
+   5.7,
+   9.3,
+   10.65,
+   12.5,
+   14.25,
+   21.05,
+   22.75
+  ]
+ },
+ {
+  "id": "B13",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "S3_42"
+  ],
+  "prompt": "[smug, teasing] Kahvemi şekersiz içerim. Umarım benimkini de öyle yapmışsındır."
+ },
+ {
+  "id": "B14",
+  "voice": "hlUWkpYImm6GeTddXpJF",
+  "files": [
+   "S4_01",
+   "S4_03",
+   "S4_05",
+   "S4_07",
+   "S4_09",
+   "S4_11",
+   "S4_13",
+   "S4_15",
+   "S4_17"
+  ],
+  "prompt": "[cheerful] Selam! Burası dolu mu? [long pause] [curious] Yenisin, değil mi? [long pause] [smug, teasing] Biraz. Sende o \"nerede olduğum hakkında en ufak fikrim yok\" bakışı var. [long pause] [cheerful] Bu arada ben Emma. [long pause] [curious] Ne okuyorsun? [long pause] [cheerful] Olamaz! Ben de! Belki aynı derslere bile gireriz. [long pause] [smug, teasing] Merak etme. Sana etrafı gösteririm. Ama önce bir sorum var. [long pause] [curious] Dün Harry Blackwood'un arabasının üstüne kahve döken kız sen misin? [long pause] [shocked] Aman Tanrım. SENDİN!",
+  "cuts": [
+   2.3,
+   4.5,
+   10.45,
+   12.5,
+   14.3,
+   18.5,
+   23.55,
+   28.72
+  ]
+ },
+ {
+  "id": "B15",
+  "voice": "hlUWkpYImm6GeTddXpJF",
+  "files": [
+   "S4_19",
+   "S4_21",
+   "S4_23",
+   "S4_25",
+   "S4_27",
+   "S4_29"
+  ],
+  "prompt": "[smug, teasing] Kızım, bütün kampüs biliyor. [long pause] [cheerful] Keşke. O araba Harry'nin bebeği gibi bir şey. [long pause] [curious] Harry'nin kim olduğunu gerçekten bilmiyorsun, değil mi? [long pause] [smug, teasing] Bol şans. Buralarda ondan kaçmak neredeyse imkânsız. [long pause] [dreamy, softly] O bu üniversitenin kralı. Basketbol yıldızı. Partilerin efsanesi. Herkes onu tanır. [long pause] [cheerful] Seninle çok eğleneceğiz, Nina.",
+  "cuts": [
+   2.6,
+   6.6,
+   10.15,
+   14.85,
+   22.42
+  ]
+ },
+ {
+  "id": "B16",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S4_02",
+   "S4_04",
+   "S4_06",
+   "S4_08",
+   "S4_10",
+   "S4_12",
+   "S4_14",
+   "S4_16",
+   "S4_18"
+  ],
+  "prompt": "[cheerful] Hayır, oturabilirsin. [long pause] [embarrassed, flustered] Bu kadar belli mi? [long pause] [annoyed] Harika. Tam da bırakmak istediğim izlenim. [long pause] [cheerful] Nina. Tanıştığımıza memnun oldum. [long pause] [natural] İşletme. [long pause] [cheerful] Bu gerçekten harika olurdu. Bana nereye gitmem gerektiğini söyleyecek birine çok ihtiyacım var. [long pause] [curious] Endişelenmeli miyim? [long pause] [shocked] Pardon? [long pause] [embarrassed, flustered] Dur. Sen bunu nereden biliyorsun?",
+  "cuts": [
+   2.0,
+   4.7,
+   8.7,
+   11.8,
+   13.5,
+   20.05,
+   22.2,
+   23.75
+  ]
+ },
+ {
+  "id": "B17",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S4_20",
+   "S4_22",
+   "S4_24",
+   "S4_26",
+   "S4_28"
+  ],
+  "prompt": "[sad] Şaka yapıyorsun. [long pause] [annoyed] Harika. Bir de arabasına takıntılı bir drama kraliçesi. [long pause] [smug, teasing] Hayır. Ve açıkçası bilmek istediğimi de sanmıyorum. [long pause] [curious] Neden? [long pause] [smug, teasing] Ve görünüşe göre çok korumacı bir araba sahibi.",
+  "cuts": [
+   1.7,
+   6.5,
+   10.7,
+   11.7
+  ]
+ },
+ {
+  "id": "B18",
+  "voice": "hlUWkpYImm6GeTddXpJF",
+  "files": [
+   "S5_01",
+   "S5_03",
+   "S5_05",
+   "S5_08",
+   "S5_35",
+   "S5_37",
+   "S5_39"
+  ],
+  "prompt": "[curious] Ha, bir de Olivia var. [long pause] [smug, teasing] Hep Harry'nin etrafında dolaşan kız. Çoğu kişi sevgili olduklarını düşünüyor. [long pause] [natural] Aslında kimse emin değil. Harry ilişkileri hakkında pek konuşmaz. [long pause] [curious] Ne dedi? [long pause] [shocked] Aman. Tanrım. [long pause] [shocked] Sen gerçekten Harry Blackwood'la BÖYLE mi konuşuyorsun? [long pause] [embarrassed, flustered] Hayır, ama... buradaki kızların çoğu ona resmen tapıyor.",
+  "cuts": [
+   2.1,
+   8.15,
+   13.1,
+   14.3,
+   16.65,
+   20.45
+  ]
+ },
+ {
+  "id": "B19",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S5_02",
+   "S5_04",
+   "S5_07",
+   "S5_09",
+   "S5_11",
+   "S5_13",
+   "S5_15",
+   "S5_19",
+   "S5_21"
+  ],
+  "prompt": "[curious] Olivia kim? [long pause] [annoyed] Muhteşem. Bir de kız arkadaşı var. [long pause] [sad] Ah, hayır. Lütfen, hayır. [long pause] [annoyed] Hiçbir şey. [long pause] [smug, teasing] Merak etme. Bugün başka arabalar buldum. [long pause] [annoyed] Maalesef. Travmatik bir deneyimdi. [long pause] [smug, teasing] Sen de dramatikleşiyorsun. Belki egonu biraz indirsen, gerçekten anlaşabilirdik. [long pause] [smug, teasing] Rica ederim. Onu kurtarabildiğime sevindim. [long pause] [smug, teasing] En azından bana bir kahve ısmarlayabilirsin.",
+  "cuts": [
+   1.4,
+   5.25,
+   8.9,
+   10.2,
+   13.6,
+   16.65,
+   22.63,
+   25.88
+  ]
+ },
+ {
+  "id": "B20",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S5_23",
+   "S5_27",
+   "S5_29",
+   "S5_34",
+   "S5_36",
+   "S5_38",
+   "S5_40"
+  ],
+  "prompt": "[cheerful] Sadece adalet istiyorum. [long pause] [natural] Nina. [long pause] [smug, teasing] Bu kadar belli mi? [long pause] [smug, teasing] Umarım görüşmeyiz. [long pause] [curious] Ne? [long pause] [annoyed] Nasıl konuşmam gerekiyor? Önünde eğilmeli miyim? [long pause] [smug, teasing] Eh, ben çoğu kız değilim.",
+  "cuts": [
+   2.25,
+   3.65,
+   5.8,
+   8.0,
+   9.1,
+   13.15
+  ]
+ },
+ {
+  "id": "B21",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "S5_06",
+   "S5_10",
+   "S5_12",
+   "S5_14",
+   "S5_17",
+   "S5_18",
+   "S5_20",
+   "S5_22",
+   "S5_24"
+  ],
+  "prompt": "[cheerful] Hey, Kahve Kız! [long pause] [smug, teasing] Umarım buraya başka bir arabaya kahve dökmeye gelmemişsindir. [long pause] [smug, teasing] Demek beni hatırlıyorsun. [long pause] [smug, teasing] Abartıyorsun. [long pause] [smug, teasing] Evet. Fark ettim. [long pause] [smug, teasing] Bu arada, arabam hayatta kaldı. [long pause] [curious] Sana teşekkür mü etmeliyim? [long pause] [curious] İlginç. Arabama zarar veriyorsun, sonra da sana kahve ısmarlamamı mı istiyorsun? [long pause] [cheerful] Belki bir gün.",
+  "cuts": [
+   2.1,
+   7.0,
+   9.3,
+   11.0,
+   13.3,
+   16.3,
+   18.55,
+   24.28
+  ]
+ },
+ {
+  "id": "B22",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "S5_31",
+   "S5_33"
+  ],
+  "prompt": "[natural] Bir dakikaya geliyorum. [long pause] [smug, teasing] Görüşürüz, Nina.",
+  "cuts": [
+   2.0
+  ]
+ },
+ {
+  "id": "B23",
+  "voice": "BYEWHFyDLw2N4T4XAVh8",
+  "files": [
+   "S5_16"
+  ],
+  "prompt": "[cheerful] Harry, sanırım seninle böyle konuşan ilk kız o."
+ },
+ {
+  "id": "B24",
+  "voice": "b1LfWQw2HwiCIFaJIwkb",
+  "files": [
+   "S5_25",
+   "S5_26",
+   "S5_28",
+   "S5_30",
+   "S5_32"
+  ],
+  "prompt": "[cheerful] Harry, her yerde seni arıyordum. [long pause] [smug, teasing] Selam. Sen kimsin? [long pause] [smug, teasing] Yeni misin? [long pause] [annoyed] Harry, geç kalacağız. [long pause] [annoyed] Peki. Beklerim.",
+  "cuts": [
+   3.2,
+   6.1,
+   8.1,
+   10.7
+  ]
+ },
+ {
+  "id": "B25",
+  "voice": "9qwBNIvACdPAhDJU7Ig6",
+  "files": [
+   "S6_01",
+   "S6_03",
+   "S6_05"
+  ],
+  "prompt": "[cheerful] Eee, üniversite nasıl? Arkadaş edindin mi? [long pause] [curious] Yemekler nasıl? Odan iyi mi? [long pause] [sad] Biliyorum tatlım. Yeni bir şehirde tek başına olmak kolay değil.",
+  "cuts": [
+   3.5,
+   6.6
+  ]
+ },
+ {
+  "id": "B26",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S6_02",
+   "S6_04",
+   "S6_06",
+   "S6_07",
+   "S6_08"
+  ],
+  "prompt": "[cheerful] Evet. Emma diye bir kızla tanıştım. Çok tatlı. [long pause] [cheerful] Anne, iyiyim. Gerçekten. [long pause] [dreamy, softly] Biliyorum. Ama alışacağım. [long pause] [annoyed] Gitmiyorum. [long pause] [smug, teasing] Belki... sadece bir saatliğine.",
+  "cuts": [
+   3.9,
+   7.1,
+   9.9,
+   11.4
+  ]
+ },
+ {
+  "id": "B27",
+  "voice": "hlUWkpYImm6GeTddXpJF",
+  "files": [
+   "S7_01",
+   "S7_03"
+  ],
+  "prompt": "[cheerful] Gördün mü? Eğleneceğiz demiştim! [long pause] [smug, teasing] Tabii. Sen nasıl istersen.",
+  "cuts": [
+   2.9
+  ]
+ },
+ {
+  "id": "B28",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S7_02",
+   "S7_05",
+   "S7_07",
+   "S7_09",
+   "S7_11",
+   "S7_13",
+   "S7_15",
+   "S7_17",
+   "S7_19"
+  ],
+  "prompt": "[smug, teasing] Bir saat. O kadar. [long pause] [smug, teasing] Aynı şeyi ben de sana sorabilirim. [long pause] [smug, teasing] Eh, ben de davet edildim. [long pause] [cheerful] Görünüşe göre koca bir bağlantı ağı var. [long pause] [smug, teasing] Nihayet, anlaştığımız bir konu. [long pause] [natural] Hayır, teşekkürler. [long pause] [smug, teasing] Sadece tanımadığım çocuklardan gelince. [long pause] [smug, teasing] Ben arabanla tanıştım. Seninle değil. [long pause] [smug, teasing] Belki normal bir soru sorarsan.",
+  "cuts": [
+   2.7,
+   5.85,
+   8.55,
+   12.0,
+   15.1,
+   17.2,
+   20.7,
+   23.95
+  ]
+ },
+ {
+  "id": "B29",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S7_26",
+   "S7_27"
+  ],
+  "prompt": "[smug, teasing] İyi geceler, Araba Çocuk. [long pause] [inner thoughts, soft and intimate] [annoyed] Hayır Nina. Aklından bile geçirme. O tam da uzak durman gereken türden bir çocuk.",
+  "cuts": [
+   2.85
+  ]
+ },
+ {
+  "id": "B30",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "S7_04",
+   "S7_06",
+   "S7_08",
+   "S7_10",
+   "S7_12",
+   "S7_14",
+   "S7_16",
+   "S7_18",
+   "S7_22"
+  ],
+  "prompt": "[curious] Senin burada ne işin var? [long pause] [smug, teasing] Burayı bilirim. [long pause] [curious] Emma tarafından mı? [long pause] [cheerful] Emma iyi biridir. [long pause] [cheerful] Bir şey içmek ister misin? [long pause] [smug, teasing] Her şeyi hep reddeder misin? [long pause] [curious] Tanıştığımızı sanıyordum. [long pause] [curious] Sence bir gün normal bir sohbet edebilecek miyiz? [long pause] [natural] Bir dakika.",
+  "cuts": [
+   2.3,
+   4.55,
+   6.45,
+   8.25,
+   9.95,
+   12.4,
+   14.45,
+   17.85
+  ]
+ },
+ {
+  "id": "B31",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "S7_24",
+   "S7_25"
+  ],
+  "prompt": "[sad] Tamam. Geliyorum. [long pause] [smug, teasing] İyi geceler, Kahve Kız.",
+  "cuts": [
+   2.5
+  ]
+ },
+ {
+  "id": "B32",
+  "voice": "b1LfWQw2HwiCIFaJIwkb",
+  "files": [
+   "S7_20",
+   "S7_21",
+   "S7_23"
+  ],
+  "prompt": "[cheerful] Harry! Seni arıyordum. [long pause] [dreamy, softly] Gel benimle dans et. [long pause] [annoyed] Harry, konuşmamız lazım.",
+  "cuts": [
+   2.4,
+   5.2
+  ]
+ },
+ {
+  "id": "B33",
+  "voice": "oPC5I9GKjMReiaM29gjY",
+  "files": [
+   "S8_01",
+   "S8_02",
+   "S8_03"
+  ],
+  "prompt": "[annoyed] Şaka yapıyor olmalısın. [long pause] [shocked] Numaramı nereden buldu? [long pause] [inner thoughts, soft and intimate] [dreamy, softly] Sanırım bu şehirdeki ilk hatamı çoktan yapmıştım.",
+  "cuts": [
+   2.15,
+   4.5
+  ]
+ }
+]
