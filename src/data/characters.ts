@@ -33,7 +33,7 @@ export const CHARACTERS: Record<CharId, CharacterDesign> = {
     eyes: "#7a8b3c", // ela
     height: 0.95,
     build: "slim",
-    day: { top: "#fbfbf8", jacket: "#1c1b20", bottom: "#7fa6cf", shoes: "#ffffff" },
+    day: { top: "#fbfbf8", jacket: "#2f2b3d", bottom: "#86acd6", shoes: "#ffffff" },
     party: { top: "#15131c", topDetail: "#2b2836", bottom: "#15131c", shoes: "#15131c", dress: true },
   },
   harry: {
@@ -46,7 +46,7 @@ export const CHARACTERS: Record<CharId, CharacterDesign> = {
     eyes: "#6f8aa3", // gri-mavi
     height: 1.08,
     build: "athletic",
-    day: { top: "#0e0e11", jacket: "#26252b", bottom: "#24262d", shoes: "#111111" },
+    day: { top: "#1e1d2a", jacket: "#363449", bottom: "#2e3142", shoes: "#1d1b26" },
     party: { top: "#141218", bottom: "#262c3a", shoes: "#111111" },
   },
   emma: {

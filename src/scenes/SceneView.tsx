@@ -153,6 +153,16 @@ export const SceneView: React.FC<{ scene: SceneDef }> = ({ scene }) => {
         </AbsoluteFill>
       </AbsoluteFill>
 
+      {/* Yumuşak çizgi film ışığı: sıcak parıltı + hafif kenar karartma */}
+      <AbsoluteFill
+        style={{
+          pointerEvents: "none",
+          background: "radial-gradient(ellipse at 50% 35%, rgba(255,236,214,0.16) 0%, rgba(255,236,214,0) 55%, rgba(70,30,70,0.22) 100%)",
+          mixBlendMode: "soft-light",
+        }}
+      />
+      <AbsoluteFill style={{ pointerEvents: "none", background: "rgba(255,214,225,0.06)" }} />
+
       <ScreenFx tl={tl} frame={frame} />
 
       {phoneShown && lastOn && lastOn.mode !== "off" && (

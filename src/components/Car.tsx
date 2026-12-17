@@ -11,9 +11,9 @@ export const Car: React.FC<{ wheelRot?: number; lights?: number; shine?: number 
     <ellipse cx={0} cy={6} rx={390} ry={22} fill="#000" opacity={0.3} />
     <defs>
       <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stopColor="#2a2b33" />
-        <stop offset="0.35" stopColor="#141519" />
-        <stop offset="1" stopColor="#0b0b0e" />
+        <stop offset="0" stopColor="#4a4b5e" />
+        <stop offset="0.35" stopColor="#2a2a38" />
+        <stop offset="1" stopColor="#1c1c27" />
       </linearGradient>
       <linearGradient id="carGlass" x1="0" y1="0" x2="1" y2="0">
         <stop offset="0" stopColor="#1c2433" />
@@ -24,6 +24,9 @@ export const Car: React.FC<{ wheelRot?: number; lights?: number; shine?: number 
     <path
       d="M -372 -70 L -374 -168 Q -372 -214 -336 -228 L -150 -242 Q -110 -246 -86 -262 L -10 -318 Q 12 -330 50 -331 L 250 -328 Q 300 -324 330 -296 L 372 -250 Q 384 -236 384 -210 L 382 -76 Q 380 -52 356 -52 L -350 -52 Q -372 -52 -372 -70 Z"
       fill="url(#carBody)"
+      stroke="#2a1d2a"
+      strokeWidth={6}
+      strokeLinejoin="round"
     />
     {/* bel çizgisi yansıması */}
     <path d="M -366 -168 Q -150 -178 376 -190" stroke="#ffffff" strokeWidth={3} opacity={0.14 + shine * 0.3} fill="none" />
@@ -55,7 +58,7 @@ export const Car: React.FC<{ wheelRot?: number; lights?: number; shine?: number 
     {[-236, 236].map((wx) => (
       <g key={wx} transform={`translate(${wx},-58)`}>
         <path d="M -100 12 A 100 100 0 0 1 100 12" fill="#050507" />
-        <circle r={74} fill="#121216" />
+        <circle r={74} fill="#22222c" stroke="#2a1d2a" strokeWidth={6} />
         <circle r={56} fill="#2e3038" />
         <g transform={`rotate(${wheelRot})`}>
           {Array.from({ length: 10 }).map((_, i) => (
