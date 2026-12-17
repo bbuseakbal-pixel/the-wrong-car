@@ -18,6 +18,22 @@ const handPos = (x: number, facing: "left" | "right", h: number) => {
 
 /* Karakterlerin ARKASINDA çizilenler */
 export const PropsBack: React.FC<{ tl: SceneTimeline; frame: number }> = ({ tl, frame }) => {
+  if (tl.scene.car) {
+    const car = tl.scene.car;
+    const drive = fxProgress(tl, "carDriveAway", frame);
+    const dx = drive.started ? easeIn(drive.p) * 1700 : 0;
+    return (
+      <g transform={`translate(${car.x + dx},${FLOOR - 10})`}>
+        <Car wheelRot={dx * 0.9} lights={1} shine={0.4} />
+        {car.stain && (
+          <g opacity={0.8}>
+            <ellipse cx={HOOD.x1 + 40} cy={HOOD.y + 3} rx={70} ry={6} fill="#6f4e37" opacity={0.55} />
+            <path d={`M ${HOOD.x1 - 10} ${HOOD.y + 12} q 4 24 -2 40`} stroke="#6f4e37" strokeWidth={6} strokeLinecap="round" opacity={0.5} fill="none" />
+          </g>
+        )}
+      </g>
+    );
+  }
   if (tl.scene.id !== "s3") return null;
   const drive = fxProgress(tl, "carDriveAway", frame);
   const beep = fxProgress(tl, "carBeep", frame);
@@ -160,6 +176,23 @@ export const PropsFront: React.FC<{ tl: SceneTimeline; frame: number }> = ({ tl,
     }
     return <g>{out}</g>;
   }
+  const watch = fxProgress(tl, "watcher", frame);
+  if (watch.started) {
+    const a = Math.min(1, watch.local / 30);
+    const flash = watch.local > 50 && watch.local < 62 ? 1 - (watch.local - 50) / 12 : 0;
+    return (
+      <g transform="translate(1720,830) scale(0.62)" opacity={a}>
+        <circle cx={40} cy={-330} r={120 * flash} fill="#ffffff" opacity={flash * 0.8} />
+        <path d="M -110 -420 Q 0 -520 110 -420 Z" fill="#14121f" />
+        <line x1={0} y1={-420} x2={0} y2={-260} stroke="#14121f" strokeWidth={8} />
+        <rect x={-40} y={-300} width={80} height={220} rx={34} fill="#14121f" />
+        <circle cx={0} cy={-340} r={34} fill="#14121f" />
+        <rect x={-34} y={-90} width={24} height={90} fill="#14121f" />
+        <rect x={10} y={-90} width={24} height={90} fill="#14121f" />
+        <rect x={26} y={-352} width={30} height={46} rx={6} fill="#2a2840" stroke="#5a5880" strokeWidth={3} />
+      </g>
+    );
+  }
   if (id === "s6") {
     const th = fxProgress(tl, "throwPhone", frame);
     if (!th.started) return null;
@@ -189,6 +222,93 @@ export const ScreenFx: React.FC<{ tl: SceneTimeline; frame: number }> = ({ tl, f
         <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 110, background: "#000" }} />
         <div style={{ position: "absolute", top: 140, right: 110, fontFamily: display, fontWeight: 700, fontSize: 54, color: "#fff", letterSpacing: 10, opacity: 0.6 + 0.4 * Math.sin(frame / 8) }}>
           ● AĞIR ÇEKİM
+        </div>
+      </div>,
+    );
+  }
+  const card = (key: string, local: number, len: number, node: React.ReactNode) => {
+    const a = interpolate(local, [0, 12, len - 14, len], [0, 1, 1, 0], clamp);
+    const s = interpolate(local, [0, 12], [0.85, 1], clamp);
+    return (
+      <div key={key} style={{ position: "absolute", inset: 0, opacity: a, display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <div style={{ transform: `scale(${s})` }}>{node}</div>
+      </div>
+    );
+  };
+  const contact = fxProgress(tl, "contact", frame);
+  if (contact.started && contact.p < 1) {
+    out.push(
+      card("contact", contact.local, contact.start === Infinity ? 0 : tl.fx.find((f) => f.id === "contact")!.end - contact.start, (
+        <div style={{ width: 620, background: "#fff", borderRadius: 40, padding: "26px 34px", border: "8px solid #4a2f45", boxShadow: "0 14px 0 #4a2f45", fontFamily: display }}>
+          <div style={{ fontSize: 30, color: "#9a8aa6", fontWeight: 600 }}>Son Aramalar</div>
+          <div style={{ display: "flex", alignItems: "center", gap: 22, marginTop: 16 }}>
+            <div style={{ width: 90, height: 90, borderRadius: 45, background: "#4f7cff", color: "#fff", fontSize: 52, display: "flex", alignItems: "center", justifyContent: "center" }}>🚗</div>
+            <div>
+              <div style={{ fontSize: 50, fontWeight: 700, color: "#1f1a2e" }}>Araba Çocuk 🚗</div>
+              <div style={{ fontSize: 28, color: "#3aa76d", fontWeight: 600 }}>↗ Giden arama · Cumartesi 23:41</div>
+            </div>
+          </div>
+        </div>
+      )),
+    );
+  }
+  const sketch = fxProgress(tl, "sketchbook", frame);
+  if (sketch.started && sketch.p < 1) {
+    const len = tl.fx.find((f) => f.id === "sketchbook")!.end - sketch.start;
+    out.push(
+      card("sketch", sketch.local, len, (
+        <div style={{ width: 980, height: 560, background: "#fbf6ea", borderRadius: 24, border: "8px solid #4a2f45", boxShadow: "0 14px 0 #4a2f45", position: "relative", overflow: "hidden" }}>
+          <svg width={964} height={544} style={{ position: "absolute", inset: 0 }}>
+            <line x1={482} y1={0} x2={482} y2={544} stroke="#d8ccb4" strokeWidth={4} />
+            {Array.from({ length: 12 }).map((_, i) => (
+              <line key={i} x1={0} y1={40 + i * 44} x2={964} y2={40 + i * 44} stroke="#e8dfcc" strokeWidth={2} />
+            ))}
+            <g stroke="#3b3550" strokeWidth={3} fill="none" strokeLinecap="round" strokeLinejoin="round">
+              {/* eski saat kulesi */}
+              <path d="M 120 470 L 120 200 L 170 150 L 220 200 L 220 470" />
+              <circle cx={170} cy={250} r={30} />
+              <path d="M 170 250 L 170 230 M 170 250 L 186 258" />
+              <path d="M 140 330 L 200 330 M 140 400 L 200 400" />
+              {/* kemerli köprü */}
+              <path d="M 260 470 Q 330 360 400 470 M 240 380 L 430 380" />
+              {/* tramvay deposu */}
+              <path d="M 540 470 L 540 270 Q 680 170 820 270 L 820 470 Z" />
+              <path d="M 600 470 L 600 360 Q 680 300 760 360 L 760 470" />
+              {Array.from({ length: 5 }).map((_, i) => (
+                <path key={i} d={`M ${580 + i * 50} 300 l 0 40`} />
+              ))}
+            </g>
+            <text x={540} y={520} fontFamily="Caveat, cursive" fontWeight={700} fontSize={34} fill="#3b3550">eski tramvay deposu — H.B.</text>
+          </svg>
+        </div>
+      )),
+    );
+  }
+  const photo = fxProgress(tl, "photo", frame);
+  if (photo.started) {
+    const a = interpolate(photo.local, [0, 14], [0, 1], clamp);
+    out.push(
+      <div key="photo" style={{ position: "absolute", left: 330, top: 210, opacity: a, transform: `rotate(-5deg) scale(${0.8 + 0.2 * a})` }}>
+        <div style={{ width: 560, background: "#fff", padding: "22px 22px 70px", borderRadius: 10, boxShadow: "0 20px 40px rgba(0,0,0,0.45)" }}>
+          <svg width={516} height={360}>
+            <rect width={516} height={360} fill="#2c2d52" />
+            {Array.from({ length: 40 }).map((_, i) => (
+              <line key={i} x1={(i * 53) % 540} y1={(i * 37) % 360} x2={((i * 53) % 540) - 6} y2={((i * 37) % 360) + 26} stroke="#cfe0ff" strokeWidth={2} opacity={0.5} />
+            ))}
+            <rect y={270} width={516} height={90} fill="#3b3d5e" />
+            <path d="M 150 270 L 150 205 Q 152 186 172 182 L 270 176 Q 300 168 320 150 L 360 130 L 470 132 Q 500 140 506 170 L 506 270 Z" fill="#1c1c27" />
+            <circle cx={210} cy={272} r={28} fill="#0f0f16" />
+            <circle cx={440} cy={272} r={28} fill="#0f0f16" />
+            <g transform="translate(330,270)">
+              <rect x={-14} y={-90} width={28} height={60} rx={12} fill="#2f2b3d" />
+              <circle cx={0} cy={-104} r={16} fill="#f6d2b8" />
+              <path d="M -18 -104 Q 0 -130 18 -104 L 20 -70 L -20 -70 Z" fill="#7b4a2d" />
+              <rect x={-12} y={-32} width={10} height={32} fill="#86acd6" />
+              <rect x={2} y={-32} width={10} height={32} fill="#86acd6" />
+            </g>
+            <text x={20} y={340} fontFamily="monospace" fontSize={18} fill="#ffd98a" opacity={0.8}>21:47</text>
+          </svg>
+          <div style={{ fontFamily: "Caveat, cursive", fontWeight: 700, fontSize: 40, color: "#c0303f", textAlign: "center", marginTop: 8 }}>Seni gördüm.</div>
         </div>
       </div>,
     );

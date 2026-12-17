@@ -1,5 +1,6 @@
 import React from "react";
 import { BgId } from "../data/types";
+import { Library, LibraryFront, Lecture, LectureFront, Rain, RainyNight } from "./Episode2Backgrounds";
 import { rand } from "../lib/rand";
 import { Cloud, LampPost, Stars, Tree, Walkers, WindowGrid } from "./common";
 
@@ -470,11 +471,39 @@ export const Background: React.FC<{ id: BgId; frame: number }> = ({ id, frame })
       return <Party frame={frame} />;
     case "street":
       return <Street frame={frame} />;
+    case "library":
+      return <Library frame={frame} />;
+    case "lecture":
+      return <Lecture frame={frame} />;
+    case "rainyNight":
+      return <RainyNight frame={frame} />;
+    case "dormNight":
+      return (
+        <g>
+          <Dorm frame={frame} />
+          <rect width={1920} height={1080} fill="#1b1740" opacity={0.42} />
+          <defs>
+            <linearGradient id="nightWin" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor="#14123a" />
+              <stop offset="1" stopColor="#3b3a78" />
+            </linearGradient>
+          </defs>
+          <rect x={1196} y={166} width={428} height={348} rx={6} fill="url(#nightWin)" />
+          <circle cx={1300} cy={250} r={44} fill="#fff4c9" />
+          <circle cx={1318} cy={238} r={40} fill="url(#nightWin)" />
+          <path d="M 1196 514 L 1196 420 L 1260 420 L 1260 380 L 1330 380 L 1330 440 L 1400 440 L 1400 360 L 1470 360 L 1470 430 L 1560 430 L 1560 400 L 1624 400 L 1624 514 Z" fill="#141230" />
+          <rect x={1404} y={166} width={12} height={348} fill="#8c86b8" />
+          <ellipse cx={1600} cy={560} rx={220} ry={160} fill="#ffd98a" opacity={0.16} />
+        </g>
+      );
   }
 };
 
 /** Karakterlerin önünde kalan nesneler (masalar vb.) */
-export const Foreground: React.FC<{ id: BgId; frame: number }> = ({ id }) => {
+export const Foreground: React.FC<{ id: BgId; frame: number }> = ({ id, frame }) => {
+  if (id === "library") return <LibraryFront frame={frame} />;
+  if (id === "lecture") return <LectureFront frame={frame} />;
+  if (id === "rainyNight") return <Rain frame={frame} />;
   if (id === "cafeteria") {
     return (
       <g>

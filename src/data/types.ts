@@ -33,7 +33,11 @@ export type BgId =
   | "hallway"
   | "dorm"
   | "party"
-  | "street";
+  | "street"
+  | "library"
+  | "lecture"
+  | "rainyNight"
+  | "dormNight";
 
 export type MusicId = "campus" | "party" | "night";
 
@@ -64,7 +68,11 @@ export type FxId =
   | "phoneRing"
   | "missedCalls"
   | "throwPhone"
-  | "sparkle";
+  | "sparkle"
+  | "contact"
+  | "sketchbook"
+  | "watcher"
+  | "photo";
 
 export type CharState = {
   x: number;
@@ -100,5 +108,9 @@ export type SceneDef = {
   bg: BgId;
   music: MusicId;
   cast: Partial<Record<CharId, Partial<CharState>>>;
+  /** Seslendirme dosya öneki (Bölüm 2: "E2_"). */
+  voPrefix?: string;
+  /** Sahnede Harry'nin siyah arabası (x konumu, kaputta eski kahve lekesi). */
+  car?: { x: number; stain?: boolean };
   beats: Beat[];
 };

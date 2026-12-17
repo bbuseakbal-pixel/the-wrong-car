@@ -1,13 +1,14 @@
 import React from "react";
 import { AbsoluteFill, Audio, interpolate, Series, Sequence, staticFile } from "remotion";
 import { EPISODE_01 } from "./data/episode01";
+import { SceneDef } from "./data/types";
 import { SceneView, sceneDuration } from "./scenes/SceneView";
 import { buildTimeline, VO_LEAD } from "./lib/timeline";
 import { EndCard, END_FRAMES, TitleCard, TITLE_FRAMES } from "./scenes/Cards";
 
-export const episodeLayout = () => {
+export const episodeLayout = (eps: SceneDef[] = EPISODE_01) => {
   let t = TITLE_FRAMES;
-  const scenes = EPISODE_01.map((s) => {
+  const scenes = eps.map((s) => {
     const d = sceneDuration(s);
     const item = { scene: s, from: t, dur: d };
     t += d;
@@ -54,14 +55,16 @@ const Music: React.FC<{ id: string; dur: number; from: number; spans: [number, n
   />
 );
 
-export const Episode: React.FC = () => {
-  const { scenes, total } = episodeLayout();
+export type EpisodeProps = { scenes?: SceneDef[]; subtitle?: string; next?: string };
+
+export const Episode: React.FC<EpisodeProps> = ({ scenes: eps = EPISODE_01, subtitle, next }) => {
+  const { scenes, total } = episodeLayout(eps);
   const spans = React.useMemo(() => speechSpans(scenes), [scenes.length]);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Series>
         <Series.Sequence durationInFrames={TITLE_FRAMES}>
-          <TitleCard />
+          <TitleCard subtitle={subtitle} />
         </Series.Sequence>
         {scenes.map(({ scene, dur }) => (
           <Series.Sequence key={scene.id} durationInFrames={dur}>
@@ -69,7 +72,7 @@ export const Episode: React.FC = () => {
           </Series.Sequence>
         ))}
         <Series.Sequence durationInFrames={END_FRAMES}>
-          <EndCard />
+          <EndCard next={next} />
         </Series.Sequence>
       </Series>
       {/* Müzik: aynı türdeki ardışık sahneleri tek parça olarak çal */}

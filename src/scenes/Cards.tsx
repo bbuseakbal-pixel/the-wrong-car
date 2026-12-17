@@ -22,7 +22,7 @@ const Bg: React.FC<{ frame: number }> = ({ frame }) => (
   </AbsoluteFill>
 );
 
-export const TitleCard: React.FC = () => {
+export const TitleCard: React.FC<{ subtitle?: string }> = ({ subtitle = "Bölüm 1 · İlk Hata" }) => {
   const f = useCurrentFrame();
   const carX = interpolate(f, [0, 90], [-700, 960], { ...clamp, easing: (t) => 1 - Math.pow(1 - t, 3) });
   const t1 = spring({ frame: f - 70, fps: FPS, config: { damping: 12 } });
@@ -49,7 +49,7 @@ export const TitleCard: React.FC = () => {
       </div>
       <div style={{ position: "absolute", top: 410, width: "100%", textAlign: "center", opacity: t2, transform: `translateY(${(1 - t2) * 30}px)` }}>
         <span style={{ fontFamily: body, fontWeight: 800, fontSize: 52, color: "#2b1d40", background: "#ffc857", padding: "10px 40px", borderRadius: 999 }}>
-          Bölüm 1 · İlk Hata
+          {subtitle}
         </span>
       </div>
       <AbsoluteFill style={{ background: "#000", opacity: out }} />
@@ -57,7 +57,7 @@ export const TitleCard: React.FC = () => {
   );
 };
 
-export const EndCard: React.FC = () => {
+export const EndCard: React.FC<{ next?: string }> = ({ next = "Kahve Randevusu?" }) => {
   const f = useCurrentFrame();
   const a = spring({ frame: f - 10, fps: FPS, config: { damping: 14 } });
   const b = spring({ frame: f - 100, fps: FPS, config: { damping: 12 } });
@@ -71,7 +71,7 @@ export const EndCard: React.FC = () => {
       </div>
       <div style={{ position: "absolute", top: 420, width: "100%", textAlign: "center", opacity: b, transform: `translateY(${(1 - b) * 40}px)` }}>
         <div style={{ fontFamily: body, fontWeight: 800, fontSize: 40, color: "#2b1d40", opacity: 0.85 }}>SONRAKİ BÖLÜM</div>
-        <div style={{ fontFamily: display, fontWeight: 700, fontSize: 96, color: "#fff8ee", textShadow: "0 6px 0 #2b1d40" }}>Kahve Randevusu?</div>
+        <div style={{ fontFamily: display, fontWeight: 700, fontSize: 96, color: "#fff8ee", textShadow: "0 6px 0 #2b1d40" }}>{next}</div>
       </div>
       <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
         <g transform="translate(330,1080) scale(0.85)">

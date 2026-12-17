@@ -120,7 +120,7 @@ export const buildTimeline = (scene: SceneDef): SceneTimeline => {
     let vo: TimedBeat["vo"];
     if ((beat.k === "line" || beat.k === "vo") && beat.text) {
       voN++;
-      const id = `S${scene.number}_${String(voN).padStart(2, "0")}`;
+      const id = `${scene.voPrefix ?? ""}S${scene.number}_${String(voN).padStart(2, "0")}`;
       const sec = VO_DURATIONS[id];
       if (sec != null) {
         const frames = Math.ceil(sec * FPS);
