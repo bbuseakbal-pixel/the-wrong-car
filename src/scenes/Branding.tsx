@@ -2,7 +2,8 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { Character } from "../components/Character";
-import { Car } from "../components/Car";
+import { Car, HOOD } from "../components/Car";
+import { Rain, RainyNight } from "../backgrounds/Episode2Backgrounds";
 import { CoffeeCup } from "../components/Props";
 import { body, display, hand } from "../lib/theme";
 
@@ -185,6 +186,55 @@ export const Episode1Cover: React.FC = () => (
     {/* Bölüm etiketi */}
     <div style={{ position: "absolute", top: 40, left: 40, fontFamily: body, fontWeight: 800, fontSize: 46, color: ink, background: gold, padding: "8px 30px", borderRadius: 999, boxShadow: `0 6px 0 ${ink}` }}>
       Bölüm 1
+    </div>
+  </AbsoluteFill>
+);
+
+/** Bölüm 2 kapağı: yağmurlu gece, kahve lekeli araba, gizli fotoğrafçı ve polaroid. */
+export const Episode2Cover: React.FC = () => (
+  <AbsoluteFill>
+    <svg width={1920} height={1080} style={{ position: "absolute", inset: 0 }}>
+      <RainyNight frame={0} />
+      <rect width={1920} height={1080} fill="#1b1838" opacity={0.25} />
+      <g transform="translate(1300,1090) scale(1.0)">
+        <Car lights={1} shine={0.5} />
+        <ellipse cx={HOOD.x1 + 40} cy={HOOD.y + 3} rx={70} ry={7} fill="#8a5a3c" opacity={0.8} />
+        <path d={`M ${HOOD.x1 - 10} ${HOOD.y + 12} q 4 24 -2 40`} stroke="#8a5a3c" strokeWidth={7} strokeLinecap="round" opacity={0.8} fill="none" />
+      </g>
+      <g transform="translate(300,1640) scale(1.72)">
+        <Character id="nina" frame={0} mood="embarrassed" moodSince={-999} outfit="day" hold="none" facing="right" walking={false} seated={false} talking={0} gesture={false} />
+      </g>
+      <g transform="translate(740,1620) scale(1.62)">
+        <Character id="harry" frame={0} mood="smug" moodSince={-999} outfit="day" hold="none" facing="left" walking={false} seated={false} talking={0} gesture={false} />
+      </g>
+      {/* şemsiyeli gizli fotoğrafçı */}
+      <g transform="translate(1835,1000) scale(1.05)" fill="#120f24">
+        <path d="M -150 -420 Q 0 -560 150 -420 Z" />
+        <rect x={-4} y={-440} width={8} height={160} />
+        <path d="M -55 -300 Q -70 -150 -60 0 L 60 0 Q 70 -150 55 -300 Q 0 -330 -55 -300 Z" />
+        <circle cx={0} cy={-330} r={40} />
+        <rect x={-75} y={-325} width={42} height={30} rx={6} />
+      </g>
+      <circle cx={1758} cy={664} r={70} fill="#fff" opacity={0.35} />
+      <circle cx={1758} cy={664} r={26} fill="#fff" opacity={0.9} />
+      <Rain frame={40} />
+    </svg>
+    {/* Başlık */}
+    <div style={{ position: "absolute", top: 34, left: 40, right: 0, textAlign: "left", fontFamily: display, fontWeight: 700, fontSize: 170, lineHeight: 0.9, color: cream, textShadow: `0 12px 0 ${ink}`, transform: "rotate(-3deg)" }}>
+      KAHVE<br /><span style={{ color: gold }}>BORCU</span>
+    </div>
+    {/* Polaroid */}
+    <div style={{ position: "absolute", top: 60, right: 90, width: 400, padding: "22px 22px 18px", background: cream, borderRadius: 8, boxShadow: `0 14px 0 ${ink}`, transform: "rotate(7deg)" }}>
+      <div style={{ height: 250, borderRadius: 4, background: "linear-gradient(180deg,#2b2a52,#4b4f7d)", position: "relative", overflow: "hidden" }}>
+        <div style={{ position: "absolute", left: 60, bottom: 40, width: 220, height: 60, borderRadius: "40px 60px 12px 12px", background: "#1c1c27" }} />
+        <div style={{ position: "absolute", left: 300, bottom: 40, width: 34, height: 110, borderRadius: 18, background: "#d98fb0" }} />
+        <div style={{ position: "absolute", right: 10, top: 8, fontFamily: body, fontWeight: 800, fontSize: 28, color: "#ffcf7a" }}>21:47</div>
+      </div>
+      <div style={{ fontFamily: hand, fontSize: 62, color: pink, textAlign: "center", marginTop: 8 }}>Seni gördüm.</div>
+    </div>
+    {/* Bölüm etiketi */}
+    <div style={{ position: "absolute", bottom: 40, left: 40, fontFamily: body, fontWeight: 800, fontSize: 46, color: ink, background: gold, padding: "8px 30px", borderRadius: 999, boxShadow: `0 6px 0 ${ink}` }}>
+      Bölüm 2
     </div>
   </AbsoluteFill>
 );
