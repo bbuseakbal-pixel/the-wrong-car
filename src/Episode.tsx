@@ -55,9 +55,9 @@ const Music: React.FC<{ id: string; dur: number; from: number; spans: [number, n
   />
 );
 
-export type EpisodeProps = { scenes?: SceneDef[]; subtitle?: string; next?: string };
+export type EpisodeProps = { scenes?: SceneDef[]; subtitle?: string; next?: string; /** false: müziksiz (Shorts için ayrı müzik eklenir) */ music?: boolean };
 
-export const Episode: React.FC<EpisodeProps> = ({ scenes: eps = EPISODE_01, subtitle, next }) => {
+export const Episode: React.FC<EpisodeProps> = ({ scenes: eps = EPISODE_01, subtitle, next, music = true }) => {
   const { scenes, total } = episodeLayout(eps);
   const spans = React.useMemo(() => speechSpans(scenes), [scenes.length]);
   return (
@@ -76,7 +76,7 @@ export const Episode: React.FC<EpisodeProps> = ({ scenes: eps = EPISODE_01, subt
         </Series.Sequence>
       </Series>
       {/* Müzik: aynı türdeki ardışık sahneleri tek parça olarak çal */}
-      {(() => {
+      {music && (() => {
         const blocks: { id: string; from: number; dur: number }[] = [{ id: "campus", from: 0, dur: TITLE_FRAMES }];
         for (const s of scenes) {
           const last = blocks[blocks.length - 1];
