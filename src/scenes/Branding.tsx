@@ -238,3 +238,38 @@ export const Episode2Cover: React.FC = () => (
     </div>
   </AbsoluteFill>
 );
+
+/** Shorts (1080x1920) için şeffaf çerçeve: üstte kanca başlığı, ortada video penceresi, altta çağrı. */
+export const SHORT_VIDEO = { x: 0, y: 560, w: 1080, h: 810 };
+export type ShortOverlayProps = { hook: string; accent: string; ep: string; cta: string };
+export const ShortOverlay: React.FC<ShortOverlayProps> = ({ hook, accent, ep, cta }) => {
+  const v = SHORT_VIDEO;
+  return (
+    <AbsoluteFill>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: v.y, background: "linear-gradient(180deg, rgba(43,29,64,0.92) 0%, rgba(43,29,64,0.75) 70%, rgba(43,29,64,0) 100%)" }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: v.y + v.h, bottom: 0, background: "linear-gradient(0deg, rgba(43,29,64,0.95) 0%, rgba(43,29,64,0.75) 70%, rgba(43,29,64,0) 100%)" }} />
+      {/* kanal rozeti */}
+      <div style={{ position: "absolute", top: 70, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 14, background: cream, borderRadius: 999, padding: "8px 30px 8px 12px", boxShadow: `0 6px 0 ${ink}` }}>
+          <svg width={64} height={64} viewBox="-32 -32 64 64"><circle r={32} fill={pink} /><g transform="translate(0,4)"><Mark s={0.48} /></g></svg>
+          <span style={{ fontFamily: display, fontWeight: 700, fontSize: 42, color: ink }}>The Wrong Car · {ep}</span>
+        </div>
+      </div>
+      {/* kanca */}
+      <div style={{ position: "absolute", top: 200, left: 50, right: 50, textAlign: "center", fontFamily: display, fontWeight: 700, fontSize: 84, lineHeight: 1.05, color: cream, textShadow: `0 7px 0 ${ink}` }}>
+        {hook}<br /><span style={{ color: gold }}>{accent}</span>
+      </div>
+      {/* video çerçevesi */}
+      <div style={{ position: "absolute", left: v.x - 2, top: v.y - 6, width: v.w + 4, height: v.h + 12, boxSizing: "border-box", borderTop: `6px solid ${gold}`, borderBottom: `6px solid ${gold}` }} />
+      {/* çağrı */}
+      <div style={{ position: "absolute", top: v.y + v.h + 120, left: 60, right: 60, textAlign: "center", fontFamily: display, fontWeight: 700, fontSize: 58, lineHeight: 1.15, color: cream, textShadow: `0 5px 0 ${ink}` }}>
+        {cta}
+      </div>
+      <div style={{ position: "absolute", top: v.y + v.h + 300, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+        <div style={{ fontFamily: body, fontWeight: 800, fontSize: 44, color: ink, background: gold, padding: "14px 44px", borderRadius: 999, boxShadow: `0 6px 0 ${ink}` }}>
+          ▶ Tam bölüm kanalda
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};

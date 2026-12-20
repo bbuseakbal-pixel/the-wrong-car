@@ -1,0 +1,12 @@
+[
+ {"id":"short-1-yanlis-araba","src":"video/The-Wrong-Car-Bolum-01.mp4","a":112.8,"z":170.3,
+  "hook":"Kahvemi yanlış","accent":"arabaya döktüm! 😱","ep":"Bölüm 1","cta":"Sahibi kampüsün en kibirli çocuğu çıktı…"},
+ {"id":"short-2-adin-ne","src":"video/The-Wrong-Car-Bolum-01.mp4","a":192.3,"z":237.2,
+  "hook":"Adımı sordu,","accent":"ben de bunu dedim 😤","ep":"Bölüm 1","cta":"İlk tanışma hiç böyle gitmemeliydi…"},
+ {"id":"short-3-kahve-borcu","src":"video/The-Wrong-Car-Bolum-02.mp4","a":88.2,"z":133.4,
+  "hook":"\"Bana kahve borçlusun\"","accent":"dedi ve bunu yaptı ☕","ep":"Bölüm 2","cta":"Numaramı nereden bulduğunu tahmin et…"},
+ {"id":"short-4-olivia","src":"video/The-Wrong-Car-Bolum-02.mp4","a":212.6,"z":264.2,
+  "hook":"Kampüsün kraliçesi","accent":"beni uyardı 😳","ep":"Bölüm 2","cta":"\"Harry'den uzak dur.\" Sence uzak durabilir mi?"},
+ {"id":"short-5-yagmur","src":"video/The-Wrong-Car-Bolum-02.mp4","a":343.8,"z":387.6,
+  "hook":"Kahve lekesini","accent":"neden temizletmedi? 💔","ep":"Bölüm 2","cta":"Ve biri o gece her şeyi gördü… 📸"}
+]
