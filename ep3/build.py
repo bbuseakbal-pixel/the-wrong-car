@@ -344,7 +344,7 @@ def build_audio(beats, total, off):
     # title music
     tm = a('m_title')[:int((off + 0.3) * SR)].copy()
     fl = int(0.8 * SR); tm[-fl:] *= np.linspace(1, 0, fl)
-    add(music, tm, 0, 0.55)
+    add(music, tm, 0, 0.4)
     # voice + sfx
     for b in beats:
         for lid, st, dd in b['items']:
@@ -385,15 +385,15 @@ def build_audio(beats, total, off):
         nz = x[np.abs(x) > 1e-4]
         return np.sqrt((nz ** 2).mean()) if len(nz) else 1
     voice *= 0.16 / rms(voice)
-    music *= 0.16 / rms(music[int(off * SR):])
-    amb *= 0.05 / rms(amb)
+    music *= 0.075 / rms(music[int(off * SR):])
+    amb *= 0.03 / rms(amb)
     # ducking envelope from voice
     fr = SR // 100
     m = len(voice) // fr
     act = (np.abs(voice[:m * fr]).reshape(m, fr).max(1) > 0.02).astype(np.float32)
     k = np.ones(40) / 40
     act = np.convolve(act, k, 'same'); act = np.clip(act * 2, 0, 1)
-    env = np.repeat(1 - 0.55 * act, fr)
+    env = np.repeat(1 - 0.7 * act, fr)
     env = np.pad(env, (0, n - len(env)), constant_values=1)
     mix = voice + music * env * 0.9 + amb * env + sfx * 0.22
     peak = np.abs(mix).max()
