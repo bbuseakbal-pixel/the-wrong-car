@@ -10,7 +10,14 @@ vig = Image.new('L', (W, H), 0); dv = ImageDraw.Draw(vig)
 for i in range(60):
     dv.rectangle([i * 8, i * 5, W - i * 8, H - i * 5], fill=int(150 - i * 2.5))
 bg = Image.composite(Image.new('RGB', (W, H), (20, 10, 30)), bg, vig.filter(ImageFilter.GaussianBlur(80)).point(lambda v: int(v * 0.55)))
+bg = ImageEnhance.Brightness(bg).enhance(0.62)
+bg = ImageEnhance.Color(bg).enhance(0.75)
+bg = Image.blend(bg, Image.new('RGB', (W, H), (25, 30, 70)), 0.28)
 im = bg.convert('RGBA'); d = ImageDraw.Draw(im)
+# vizör köşeleri + REC
+vc = (255, 255, 255, 170); L_ = 70; m = 28
+for (x, y, sx, sy) in [(m, m, 1, 1), (W - m, m, -1, 1), (m, H - m, 1, -1), (W - m, H - m, -1, -1)]:
+    d.line([(x, y), (x + sx * L_, y)], fill=vc, width=6); d.line([(x, y), (x, y + sy * L_)], fill=vc, width=6)
 
 def text_shadow(xy, s, font, fill, sh=10):
     x, y = xy
@@ -19,9 +26,18 @@ def text_shadow(xy, s, font, fill, sh=10):
     im.alpha_composite(layer.filter(ImageFilter.GaussianBlur(4)))
     d.text((x, y), s, font=font, fill=fill, stroke_width=6, stroke_fill=(40, 20, 50))
 
-ft = ImageFont.truetype(F + 'Outfit-Bold.ttf', 190)
-text_shadow((50, 20), 'UNUTULMUŞ', ft, (255, 248, 235))
-text_shadow((50, 200), 'YERLER', ft, (255, 200, 80))
+ft = ImageFont.truetype(F + 'Outfit-Bold.ttf', 96)
+text_shadow((70, 50), 'UNUTULMUŞ', ft, (255, 248, 235), sh=6)
+text_shadow((70 + d.textlength('UNUTULMUŞ ', font=ft) + 12, 50), 'YERLER', ft, (255, 200, 80), sh=6)
+# REC
+fr = ImageFont.truetype(F + 'Outfit-Bold.ttf', 46)
+d.ellipse([78, 182, 110, 214], fill=(235, 40, 50)); d.text((124, 172), 'REC', font=fr, fill=(255, 255, 255, 220))
+# kanca yazısı
+fk = ImageFont.truetype(F + 'Outfit-Bold.ttf', 150)
+x_r = W - 70
+for txt, y, col in [('BİZİ KİM', 655, (255, 248, 235)), ('İZLİYOR?', 815, (240, 45, 60))]:
+    tw = d.textlength(txt, font=fk)
+    text_shadow((x_r - tw, y), txt, fk, col)
 
 # polaroid: gizli fotoğrafçı
 pw, ph = 460, 520
@@ -43,8 +59,8 @@ im.alpha_composite(rot, (W - rot.width - 30, 10))
 # Bölüm 3 etiketi
 fb = ImageFont.truetype(F + 'Outfit-Bold.ttf', 70)
 lbl = 'Bölüm 3'; tw = d.textlength(lbl, font=fb)
-d.rounded_rectangle([40, H - 140, 40 + tw + 70, H - 40], 50, fill=(255, 200, 80), outline=(40, 20, 50), width=5)
-d.text((75, H - 133), lbl, font=fb, fill=(40, 20, 50))
+d.rounded_rectangle([60, H - 160, 60 + tw + 70, H - 60], 50, fill=(255, 200, 80), outline=(40, 20, 50), width=5)
+d.text((95, H - 153), lbl, font=fb, fill=(40, 20, 50))
 
 im.convert('RGB').save(f'{D}/video/kapak-bolum-03.jpg', quality=92)
 print('ok')
