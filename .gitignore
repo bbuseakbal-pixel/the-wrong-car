@@ -7,3 +7,4 @@ ep3/build_shorts/
 __pycache__/
 ep4/build/
 ep4/vo_raw/status_*.json
+ep4/build_shorts/
