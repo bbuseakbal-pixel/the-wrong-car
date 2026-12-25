@@ -1,0 +1,285 @@
+[
+ {
+  "id": "S1_emma",
+  "voice": "hlUWkpYImm6GeTddXpJF",
+  "files": [
+   "E4_S1_01",
+   "E4_S1_03",
+   "E4_S1_05"
+  ],
+  "prompt": "[sleepy] Saat gece yarısı. Neden dedektif dizisindeymişiz gibi bakıyorsun? [long pause] [shocked] Seni takip eden birini mi övüyorsun şu an? [long pause] [whispering] Bu... bir kolye mi?"
+ },
+ {
+  "id": "S1_nina",
+  "voice": "xpL1ZDXV5e2JlFDz6T6P",
+  "files": [
+   "E4_S1_02",
+   "E4_S1_04",
+   "E4_S1_06"
+  ],
+  "prompt": "[thoughtful, soft] Çünkü bu fotoğraflar çok iyi, Emma. [long pause] [confident] Bak. Hepsi aynı açıdan, yukarıdan. Işık hep arkada. Bu amatör işi değil. Bunu çeken kişi fotoğrafçı. [long pause] [inner thoughts, soft and intimate, determined] Gizemli fotoğrafçı, bir hata yaptın. Kendi fotoğrafına girdin."
+ },
+ {
+  "id": "S2_dad",
+  "voice": "C6X7MvMd1a1C6vJsixHV",
+  "files": [
+   "E4_S2_01",
+   "E4_S2_03",
+   "E4_S2_05",
+   "E4_S2_06"
+  ],
+  "prompt": "[on the phone, cold] Harry. Kısa konuşacağım. O fotoğrafları ben çektirmedim. [long pause] [on the phone, natural] İmzasız bir zarf geldi. İçinde fotoğraflar ve bir not: \"Oğlunuz yolunu kaybediyor.\" Ben de şoförü gönderip kontrol ettirdim. O kadar. [long pause] [on the phone, hesitant] Hatalıydım. Bunu... sık söylemem. [long pause] [on the phone, natural] Ayrıca bilmen gereken bir şey var. Şirket o eski istasyonu satın aldı. Önümüzdeki ay yıkılacak."
+ },
+ {
+  "id": "S2_harry",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "E4_S2_02",
+   "E4_S2_04",
+   "E4_S2_07",
+   "E4_S2_09"
+  ],
+  "prompt": "[shocked] Ne? [long pause] [angry] \"O kadar\" mı? Bizi takip ettirdin, baba. [long pause] [thoughtful, soft] Annemin istasyonu... yıkılacak. [long pause] [smiling] Proje için mi?"
+ },
+ {
+  "id": "S2_nina",
+  "voice": "xpL1ZDXV5e2JlFDz6T6P",
+  "files": [
+   "E4_S2_08",
+   "E4_S2_10"
+  ],
+  "prompt": "[warm] O zaman iki işimiz var, Araba Çocuk. Fotoğrafçıyı bulacağız ve istasyonu kurtaracağız. [long pause] [laughing softly] Proje için. Tabii ki."
+ },
+ {
+  "id": "S3_olivia",
+  "voice": "b1LfWQw2HwiCIFaJIwkb",
+  "files": [
+   "E4_S3_01",
+   "E4_S3_04"
+  ],
+  "prompt": "[thoughtful, soft] Gümüş fotoğraf makinesi kolyesi... Bunu bir yerde gördüm. [long pause] [confident] Geçen yıl ben de proje grubundaydım. Mesajlar, grubun listesi açıklandıktan bir gün sonra başladı."
+ },
+ {
+  "id": "S3_jake",
+  "voice": "BYEWHFyDLw2N4T4XAVh8",
+  "files": [
+   "E4_S3_02",
+   "E4_S3_10"
+  ],
+  "prompt": "[cheerful] Ben de gördüm! Bir dondurmacının vitrininde. Yoksa o kurabiye miydi? [long pause] [excited] Tuzak mı? Ben de varım! Kamuflaj giyebilir miyim?"
+ },
+ {
+  "id": "S3_emma",
+  "voice": "hlUWkpYImm6GeTddXpJF",
+  "files": [
+   "E4_S3_03",
+   "E4_S3_08",
+   "E4_S3_11"
+  ],
+  "prompt": "[annoyed] Jake. Lütfen. [long pause] [determined] Emin olmadan kimseyi suçlayamayız. Bir tuzak kurmalıyız. [long pause] [smug, teasing] Jake, sen dondurma kamyonu kadar dikkat çekiyorsun."
+ },
+ {
+  "id": "S3_nina",
+  "voice": "xpL1ZDXV5e2JlFDz6T6P",
+  "files": [
+   "E4_S3_05",
+   "E4_S3_07",
+   "E4_S3_09"
+  ],
+  "prompt": "[shocked] Bu yıl da öyle oldu. Eşleşmeler okunduktan hemen sonra. [long pause] [whispering] Sınıf temsilcisi. Chloe. [long pause] [confident] Sadece Chloe'ye sahte bir plan söyleyeceğim. \"Cuma, gün batımı, istasyonun çatısında son çekim.\" Mesaj gelirse... cevabımızı alırız."
+ },
+ {
+  "id": "S3_harry",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "E4_S3_06"
+  ],
+  "prompt": "[curious] Listeyi kim okudu?"
+ },
+ {
+  "id": "S4_harry",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "E4_S4_01",
+   "E4_S4_03"
+  ],
+  "prompt": "[whispering] Rol yapmamız gerekiyor. Romantik görünmeliyiz. [long pause] [laughing softly] Tabii ki."
+ },
+ {
+  "id": "S4_nina",
+  "voice": "xpL1ZDXV5e2JlFDz6T6P",
+  "files": [
+   "E4_S4_02",
+   "E4_S4_04"
+  ],
+  "prompt": "[embarrassed, flustered] Zor olmayacak... yani, rol olarak. Rol yapmak zor olmayacak. [long pause] [whispering] Buradalar."
+ },
+ {
+  "id": "S4_jake",
+  "voice": "BYEWHFyDLw2N4T4XAVh8",
+  "files": [
+   "E4_S4_05"
+  ],
+  "prompt": "[excited, shouting] GÖRDÜM! Kamuflaj modu kapalı!"
+ },
+ {
+  "id": "S4_chloe",
+  "voice": "AtCqglsS9sXaXLbu0Zco",
+  "files": [
+   "E4_S4_06"
+  ],
+  "prompt": "[calm but trembling voice] Merhaba Nina. Liste için teşekkürler."
+ },
+ {
+  "id": "S5_harry",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "E4_S5_01",
+   "E4_S5_06",
+   "E4_S5_08"
+  ],
+  "prompt": "[shocked] Chloe? Sınıf temsilcisi Chloe? Neden? [long pause] [thoughtful, soft] \"Bazı insanlar unutulmuş yerler gibidir. Kimse dikkatle bakmaz.\" [long pause] [warm but firm] Ben söyledim. Çatıda. Ve haklıymışım. Sana dikkatle bakmadım, Chloe. Özür dilerim. Ama insanları korkutarak kimse seni görmez."
+ },
+ {
+  "id": "S5_chloe",
+  "voice": "AtCqglsS9sXaXLbu0Zco",
+  "files": [
+   "E4_S5_02",
+   "E4_S5_03",
+   "E4_S5_05",
+   "E4_S5_07",
+   "E4_S5_10",
+   "E4_S5_12"
+  ],
+  "prompt": "[bittersweet] Üç yıldır aynı sınıftayız, Harry. Bana kaç kere adımla seslendin? [long pause] [thoughtful, soft] Hiç. Ben listeleri okuyan kızdım. Sen herkesi gördün ama beni görmedin. Sonra Olivia geldi. Şimdi Nina. [long pause] [embarrassed, flustered] Uzak durursanız... belki bakardı diye düşündüm. Babasına fotoğrafları göndermek de... aynı plan. [long pause] [shocked] Sen... bunu nereden... [long pause] [quietly] Hepsi bunda. Başka kopya yok. Yarın dekanın odasına kendim gideceğim. Ve temsilcilikten istifa edeceğim. [long pause] [smiling] Anlaştık."
+ },
+ {
+  "id": "S5_olivia",
+  "voice": "b1LfWQw2HwiCIFaJIwkb",
+  "files": [
+   "E4_S5_04",
+   "E4_S5_11"
+  ],
+  "prompt": "[angry] Yani beni de sen mi korkuttun? [long pause] [natural] Bir de benden özür dileyeceksin. Kahveyle. Büyük boy."
+ },
+ {
+  "id": "S5_nina",
+  "voice": "xpL1ZDXV5e2JlFDz6T6P",
+  "files": [
+   "E4_S5_09"
+  ],
+  "prompt": "[warm] Görülmek istemek suç değil. Ama yöntemin yanlış. Fotoğrafların harika, biliyor musun? Keşke onları bize başka türlü gösterseydin."
+ },
+ {
+  "id": "S5_jake",
+  "voice": "BYEWHFyDLw2N4T4XAVh8",
+  "files": [
+   "E4_S5_13"
+  ],
+  "prompt": "[cheerful] Bu arada... Emma? Benimle bir dondurma yer misin? Gerçek bir randevu. Proje değil."
+ },
+ {
+  "id": "S5_emma",
+  "voice": "hlUWkpYImm6GeTddXpJF",
+  "files": [
+   "E4_S5_14"
+  ],
+  "prompt": "[embarrassed, flustered] Önce kalk Jake. Sonra... evet."
+ },
+ {
+  "id": "S6_dad",
+  "voice": "C6X7MvMd1a1C6vJsixHV",
+  "files": [
+   "E4_S6_01",
+   "E4_S6_03",
+   "E4_S6_05",
+   "E4_S6_06"
+  ],
+  "prompt": "[thoughtful, soft] Bunu... sen mi çizdin? [long pause] [softening] Bu fotoğrafı sen mi çektin? [long pause] [almost smiling] İstasyon yıkılmayacak. Restorasyon projesinin mimarı... oğlum olacak. Tabii önce diplomasını alırsa. [long pause] [polite] Nina. Sana bir kahve borçlu olduğumu duydum. Takip ettirdiğim için."
+ },
+ {
+  "id": "S6_harry",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "E4_S6_02"
+  ],
+  "prompt": "[confident] Yıkmak yerine yenilemek. Kütüphane, kafe, bir de çatıda seyir terası. Annemin istediği gibi."
+ },
+ {
+  "id": "S6_nina",
+  "voice": "xpL1ZDXV5e2JlFDz6T6P",
+  "files": [
+   "E4_S6_04",
+   "E4_S6_07"
+  ],
+  "prompt": "[embarrassed, flustered] Kompozisyon için... insan figürü lazımdı. [long pause] [laughing softly] Arabanıza dökmezseniz kabul ediyorum."
+ },
+ {
+  "id": "S7_mom",
+  "voice": "9qwBNIvACdPAhDJU7Ig6",
+  "files": [
+   "E4_S7_01",
+   "E4_S7_03",
+   "E4_S7_05",
+   "E4_S7_07"
+  ],
+  "prompt": "[cheerful] Tatlım! Sergi nasıl geçti? O proje arkadaşı orada mı? [long pause] [shocked] Ayrıldınız mı?! [long pause] [excited] Biliyordum! Babana söyleyeceğim. Hayır, önce teyzene. Hayır, önce babana! [long pause] [warm] Harry! Kahve lekesi çıktı mı arabadan?"
+ },
+ {
+  "id": "S7_nina",
+  "voice": "xpL1ZDXV5e2JlFDz6T6P",
+  "files": [
+   "E4_S7_02",
+   "E4_S7_04"
+  ],
+  "prompt": "[smiling] Anne... artık proje arkadaşı değil. [long pause] [embarrassed, flustered] Hayır. Yani... daha fazlası. Galiba."
+ },
+ {
+  "id": "S7_harry",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "E4_S7_06",
+   "E4_S7_08"
+  ],
+  "prompt": "[polite] İyi akşamlar efendim. [long pause] [laughing softly] Çıkmadı. Ama artık çıkmasını istemiyorum."
+ },
+ {
+  "id": "S8_harry",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "E4_S8_01",
+   "E4_S8_03",
+   "E4_S8_05",
+   "E4_S8_07"
+  ],
+  "prompt": "[thoughtful, soft] Hiç düşündün mü? O gün yanlış arabaya binmeseydin... [long pause] [smug, teasing] Kaputuma. [long pause] [warm] Ben sana hiç bakmamış olurdum. Belki de unutulmuş yerlerden biri olarak kalırdın. [long pause] [confident] Dikkatle."
+ },
+ {
+  "id": "S8_nina",
+  "voice": "xpL1ZDXV5e2JlFDz6T6P",
+  "files": [
+   "E4_S8_02",
+   "E4_S8_04",
+   "E4_S8_06"
+  ],
+  "prompt": "[laughing softly] Kahveyi yanlış arabaya dökmeseydim. [long pause] [laughing softly] Kaputuna. [long pause] [warm] Ama baktın."
+ },
+ {
+  "id": "S9_harry",
+  "voice": "Q5n6GDIjpN0pLOlycRFT",
+  "files": [
+   "E4_S9_01"
+  ],
+  "prompt": "[cheerful] Günaydın, Kahve Kız."
+ },
+ {
+  "id": "S9_nina",
+  "voice": "xpL1ZDXV5e2JlFDz6T6P",
+  "files": [
+   "E4_S9_02",
+   "E4_S9_03",
+   "E4_S9_04"
+  ],
+  "prompt": "[cheerful] Günaydın, Araba Çocuk. [long pause] [inner thoughts, soft and intimate, warm] İlk hatam yanlış arabaya kahve dökmekti. İkincisi o arabaya binmekti. [long pause] [inner thoughts, soft and intimate, smiling] Ama bazen yanlış araba... seni tam olman gereken yere götürür."
+ }
+]

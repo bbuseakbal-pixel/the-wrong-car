@@ -5,3 +5,5 @@ out
 ep3/build/
 ep3/build_shorts/
 __pycache__/
+ep4/build/
+ep4/vo_raw/status_*.json

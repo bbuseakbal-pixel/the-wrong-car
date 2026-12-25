@@ -1,0 +1,586 @@
+[
+ {
+  "id": "E4_S1_01",
+  "scene": 1,
+  "sp": "emma",
+  "tone": "sleepy",
+  "text": "Saat gece yarısı. Neden dedektif dizisindeymişiz gibi bakıyorsun?",
+  "inner": false
+ },
+ {
+  "id": "E4_S1_02",
+  "scene": 1,
+  "sp": "nina",
+  "tone": "thoughtful, soft",
+  "text": "Çünkü bu fotoğraflar çok iyi, Emma.",
+  "inner": false
+ },
+ {
+  "id": "E4_S1_03",
+  "scene": 1,
+  "sp": "emma",
+  "tone": "shocked",
+  "text": "Seni takip eden birini mi övüyorsun şu an?",
+  "inner": false
+ },
+ {
+  "id": "E4_S1_04",
+  "scene": 1,
+  "sp": "nina",
+  "tone": "confident",
+  "text": "Bak. Hepsi aynı açıdan, yukarıdan. Işık hep arkada. Bu amatör işi değil. Bunu çeken kişi fotoğrafçı.",
+  "inner": false
+ },
+ {
+  "id": "E4_S1_05",
+  "scene": 1,
+  "sp": "emma",
+  "tone": "whispering",
+  "text": "Bu... bir kolye mi?",
+  "inner": false
+ },
+ {
+  "id": "E4_S1_06",
+  "scene": 1,
+  "sp": "nina",
+  "tone": "inner thoughts, soft and intimate, determined",
+  "text": "Gizemli fotoğrafçı, bir hata yaptın. Kendi fotoğrafına girdin.",
+  "inner": true
+ },
+ {
+  "id": "E4_S2_01",
+  "scene": 2,
+  "sp": "dad",
+  "tone": "on the phone, cold",
+  "text": "Harry. Kısa konuşacağım. O fotoğrafları ben çektirmedim.",
+  "inner": false
+ },
+ {
+  "id": "E4_S2_02",
+  "scene": 2,
+  "sp": "harry",
+  "tone": "shocked",
+  "text": "Ne?",
+  "inner": false
+ },
+ {
+  "id": "E4_S2_03",
+  "scene": 2,
+  "sp": "dad",
+  "tone": "on the phone, natural",
+  "text": "İmzasız bir zarf geldi. İçinde fotoğraflar ve bir not: \"Oğlunuz yolunu kaybediyor.\" Ben de şoförü gönderip kontrol ettirdim. O kadar.",
+  "inner": false
+ },
+ {
+  "id": "E4_S2_04",
+  "scene": 2,
+  "sp": "harry",
+  "tone": "angry",
+  "text": "\"O kadar\" mı? Bizi takip ettirdin, baba.",
+  "inner": false
+ },
+ {
+  "id": "E4_S2_05",
+  "scene": 2,
+  "sp": "dad",
+  "tone": "on the phone, hesitant",
+  "text": "Hatalıydım. Bunu... sık söylemem.",
+  "inner": false
+ },
+ {
+  "id": "E4_S2_06",
+  "scene": 2,
+  "sp": "dad",
+  "tone": "on the phone, natural",
+  "text": "Ayrıca bilmen gereken bir şey var. Şirket o eski istasyonu satın aldı. Önümüzdeki ay yıkılacak.",
+  "inner": false
+ },
+ {
+  "id": "E4_S2_07",
+  "scene": 2,
+  "sp": "harry",
+  "tone": "thoughtful, soft",
+  "text": "Annemin istasyonu... yıkılacak.",
+  "inner": false
+ },
+ {
+  "id": "E4_S2_08",
+  "scene": 2,
+  "sp": "nina",
+  "tone": "warm",
+  "text": "O zaman iki işimiz var, Araba Çocuk. Fotoğrafçıyı bulacağız ve istasyonu kurtaracağız.",
+  "inner": false
+ },
+ {
+  "id": "E4_S2_09",
+  "scene": 2,
+  "sp": "harry",
+  "tone": "smiling",
+  "text": "Proje için mi?",
+  "inner": false
+ },
+ {
+  "id": "E4_S2_10",
+  "scene": 2,
+  "sp": "nina",
+  "tone": "laughing softly",
+  "text": "Proje için. Tabii ki.",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_01",
+  "scene": 3,
+  "sp": "olivia",
+  "tone": "thoughtful, soft",
+  "text": "Gümüş fotoğraf makinesi kolyesi... Bunu bir yerde gördüm.",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_02",
+  "scene": 3,
+  "sp": "jake",
+  "tone": "cheerful",
+  "text": "Ben de gördüm! Bir dondurmacının vitrininde. Yoksa o kurabiye miydi?",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_03",
+  "scene": 3,
+  "sp": "emma",
+  "tone": "annoyed",
+  "text": "Jake. Lütfen.",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_04",
+  "scene": 3,
+  "sp": "olivia",
+  "tone": "confident",
+  "text": "Geçen yıl ben de proje grubundaydım. Mesajlar, grubun listesi açıklandıktan bir gün sonra başladı.",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_05",
+  "scene": 3,
+  "sp": "nina",
+  "tone": "shocked",
+  "text": "Bu yıl da öyle oldu. Eşleşmeler okunduktan hemen sonra.",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_06",
+  "scene": 3,
+  "sp": "harry",
+  "tone": "curious",
+  "text": "Listeyi kim okudu?",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_07",
+  "scene": 3,
+  "sp": "nina",
+  "tone": "whispering",
+  "text": "Sınıf temsilcisi. Chloe.",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_08",
+  "scene": 3,
+  "sp": "emma",
+  "tone": "determined",
+  "text": "Emin olmadan kimseyi suçlayamayız. Bir tuzak kurmalıyız.",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_09",
+  "scene": 3,
+  "sp": "nina",
+  "tone": "confident",
+  "text": "Sadece Chloe'ye sahte bir plan söyleyeceğim. \"Cuma, gün batımı, istasyonun çatısında son çekim.\" Mesaj gelirse... cevabımızı alırız.",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_10",
+  "scene": 3,
+  "sp": "jake",
+  "tone": "excited",
+  "text": "Tuzak mı? Ben de varım! Kamuflaj giyebilir miyim?",
+  "inner": false
+ },
+ {
+  "id": "E4_S3_11",
+  "scene": 3,
+  "sp": "emma",
+  "tone": "smug, teasing",
+  "text": "Jake, sen dondurma kamyonu kadar dikkat çekiyorsun.",
+  "inner": false
+ },
+ {
+  "id": "E4_S4_01",
+  "scene": 4,
+  "sp": "harry",
+  "tone": "whispering",
+  "text": "Rol yapmamız gerekiyor. Romantik görünmeliyiz.",
+  "inner": false
+ },
+ {
+  "id": "E4_S4_02",
+  "scene": 4,
+  "sp": "nina",
+  "tone": "embarrassed, flustered",
+  "text": "Zor olmayacak... yani, rol olarak. Rol yapmak zor olmayacak.",
+  "inner": false
+ },
+ {
+  "id": "E4_S4_03",
+  "scene": 4,
+  "sp": "harry",
+  "tone": "laughing softly",
+  "text": "Tabii ki.",
+  "inner": false
+ },
+ {
+  "id": "E4_S4_04",
+  "scene": 4,
+  "sp": "nina",
+  "tone": "whispering",
+  "text": "Buradalar.",
+  "inner": false
+ },
+ {
+  "id": "E4_S4_05",
+  "scene": 4,
+  "sp": "jake",
+  "tone": "excited, shouting",
+  "text": "GÖRDÜM! Kamuflaj modu kapalı!",
+  "inner": false
+ },
+ {
+  "id": "E4_S4_06",
+  "scene": 4,
+  "sp": "chloe",
+  "tone": "calm but trembling voice",
+  "text": "Merhaba Nina. Liste için teşekkürler.",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_01",
+  "scene": 5,
+  "sp": "harry",
+  "tone": "shocked",
+  "text": "Chloe? Sınıf temsilcisi Chloe? Neden?",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_02",
+  "scene": 5,
+  "sp": "chloe",
+  "tone": "bittersweet",
+  "text": "Üç yıldır aynı sınıftayız, Harry. Bana kaç kere adımla seslendin?",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_03",
+  "scene": 5,
+  "sp": "chloe",
+  "tone": "thoughtful, soft",
+  "text": "Hiç. Ben listeleri okuyan kızdım. Sen herkesi gördün ama beni görmedin. Sonra Olivia geldi. Şimdi Nina.",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_04",
+  "scene": 5,
+  "sp": "olivia",
+  "tone": "angry",
+  "text": "Yani beni de sen mi korkuttun?",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_05",
+  "scene": 5,
+  "sp": "chloe",
+  "tone": "embarrassed, flustered",
+  "text": "Uzak durursanız... belki bakardı diye düşündüm. Babasına fotoğrafları göndermek de... aynı plan.",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_06",
+  "scene": 5,
+  "sp": "harry",
+  "tone": "thoughtful, soft",
+  "text": "\"Bazı insanlar unutulmuş yerler gibidir. Kimse dikkatle bakmaz.\"",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_07",
+  "scene": 5,
+  "sp": "chloe",
+  "tone": "shocked",
+  "text": "Sen... bunu nereden...",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_08",
+  "scene": 5,
+  "sp": "harry",
+  "tone": "warm but firm",
+  "text": "Ben söyledim. Çatıda. Ve haklıymışım. Sana dikkatle bakmadım, Chloe. Özür dilerim. Ama insanları korkutarak kimse seni görmez.",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_09",
+  "scene": 5,
+  "sp": "nina",
+  "tone": "warm",
+  "text": "Görülmek istemek suç değil. Ama yöntemin yanlış. Fotoğrafların harika, biliyor musun? Keşke onları bize başka türlü gösterseydin.",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_10",
+  "scene": 5,
+  "sp": "chloe",
+  "tone": "quietly",
+  "text": "Hepsi bunda. Başka kopya yok. Yarın dekanın odasına kendim gideceğim. Ve temsilcilikten istifa edeceğim.",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_11",
+  "scene": 5,
+  "sp": "olivia",
+  "tone": "natural",
+  "text": "Bir de benden özür dileyeceksin. Kahveyle. Büyük boy.",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_12",
+  "scene": 5,
+  "sp": "chloe",
+  "tone": "smiling",
+  "text": "Anlaştık.",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_13",
+  "scene": 5,
+  "sp": "jake",
+  "tone": "cheerful",
+  "text": "Bu arada... Emma? Benimle bir dondurma yer misin? Gerçek bir randevu. Proje değil.",
+  "inner": false
+ },
+ {
+  "id": "E4_S5_14",
+  "scene": 5,
+  "sp": "emma",
+  "tone": "embarrassed, flustered",
+  "text": "Önce kalk Jake. Sonra... evet.",
+  "inner": false
+ },
+ {
+  "id": "E4_S6_01",
+  "scene": 6,
+  "sp": "dad",
+  "tone": "thoughtful, soft",
+  "text": "Bunu... sen mi çizdin?",
+  "inner": false
+ },
+ {
+  "id": "E4_S6_02",
+  "scene": 6,
+  "sp": "harry",
+  "tone": "confident",
+  "text": "Yıkmak yerine yenilemek. Kütüphane, kafe, bir de çatıda seyir terası. Annemin istediği gibi.",
+  "inner": false
+ },
+ {
+  "id": "E4_S6_03",
+  "scene": 6,
+  "sp": "dad",
+  "tone": "softening",
+  "text": "Bu fotoğrafı sen mi çektin?",
+  "inner": false
+ },
+ {
+  "id": "E4_S6_04",
+  "scene": 6,
+  "sp": "nina",
+  "tone": "embarrassed, flustered",
+  "text": "Kompozisyon için... insan figürü lazımdı.",
+  "inner": false
+ },
+ {
+  "id": "E4_S6_05",
+  "scene": 6,
+  "sp": "dad",
+  "tone": "almost smiling",
+  "text": "İstasyon yıkılmayacak. Restorasyon projesinin mimarı... oğlum olacak. Tabii önce diplomasını alırsa.",
+  "inner": false
+ },
+ {
+  "id": "E4_S6_06",
+  "scene": 6,
+  "sp": "dad",
+  "tone": "polite",
+  "text": "Nina. Sana bir kahve borçlu olduğumu duydum. Takip ettirdiğim için.",
+  "inner": false
+ },
+ {
+  "id": "E4_S6_07",
+  "scene": 6,
+  "sp": "nina",
+  "tone": "laughing softly",
+  "text": "Arabanıza dökmezseniz kabul ediyorum.",
+  "inner": false
+ },
+ {
+  "id": "E4_S7_01",
+  "scene": 7,
+  "sp": "mom",
+  "tone": "cheerful",
+  "text": "Tatlım! Sergi nasıl geçti? O proje arkadaşı orada mı?",
+  "inner": false
+ },
+ {
+  "id": "E4_S7_02",
+  "scene": 7,
+  "sp": "nina",
+  "tone": "smiling",
+  "text": "Anne... artık proje arkadaşı değil.",
+  "inner": false
+ },
+ {
+  "id": "E4_S7_03",
+  "scene": 7,
+  "sp": "mom",
+  "tone": "shocked",
+  "text": "Ayrıldınız mı?!",
+  "inner": false
+ },
+ {
+  "id": "E4_S7_04",
+  "scene": 7,
+  "sp": "nina",
+  "tone": "embarrassed, flustered",
+  "text": "Hayır. Yani... daha fazlası. Galiba.",
+  "inner": false
+ },
+ {
+  "id": "E4_S7_05",
+  "scene": 7,
+  "sp": "mom",
+  "tone": "excited",
+  "text": "Biliyordum! Babana söyleyeceğim. Hayır, önce teyzene. Hayır, önce babana!",
+  "inner": false
+ },
+ {
+  "id": "E4_S7_06",
+  "scene": 7,
+  "sp": "harry",
+  "tone": "polite",
+  "text": "İyi akşamlar efendim.",
+  "inner": false
+ },
+ {
+  "id": "E4_S7_07",
+  "scene": 7,
+  "sp": "mom",
+  "tone": "warm",
+  "text": "Harry! Kahve lekesi çıktı mı arabadan?",
+  "inner": false
+ },
+ {
+  "id": "E4_S7_08",
+  "scene": 7,
+  "sp": "harry",
+  "tone": "laughing softly",
+  "text": "Çıkmadı. Ama artık çıkmasını istemiyorum.",
+  "inner": false
+ },
+ {
+  "id": "E4_S8_01",
+  "scene": 8,
+  "sp": "harry",
+  "tone": "thoughtful, soft",
+  "text": "Hiç düşündün mü? O gün yanlış arabaya binmeseydin...",
+  "inner": false
+ },
+ {
+  "id": "E4_S8_02",
+  "scene": 8,
+  "sp": "nina",
+  "tone": "laughing softly",
+  "text": "Kahveyi yanlış arabaya dökmeseydim.",
+  "inner": false
+ },
+ {
+  "id": "E4_S8_03",
+  "scene": 8,
+  "sp": "harry",
+  "tone": "smug, teasing",
+  "text": "Kaputuma.",
+  "inner": false
+ },
+ {
+  "id": "E4_S8_04",
+  "scene": 8,
+  "sp": "nina",
+  "tone": "laughing softly",
+  "text": "Kaputuna.",
+  "inner": false
+ },
+ {
+  "id": "E4_S8_05",
+  "scene": 8,
+  "sp": "harry",
+  "tone": "warm",
+  "text": "Ben sana hiç bakmamış olurdum. Belki de unutulmuş yerlerden biri olarak kalırdın.",
+  "inner": false
+ },
+ {
+  "id": "E4_S8_06",
+  "scene": 8,
+  "sp": "nina",
+  "tone": "warm",
+  "text": "Ama baktın.",
+  "inner": false
+ },
+ {
+  "id": "E4_S8_07",
+  "scene": 8,
+  "sp": "harry",
+  "tone": "confident",
+  "text": "Dikkatle.",
+  "inner": false
+ },
+ {
+  "id": "E4_S9_01",
+  "scene": 9,
+  "sp": "harry",
+  "tone": "cheerful",
+  "text": "Günaydın, Kahve Kız.",
+  "inner": false
+ },
+ {
+  "id": "E4_S9_02",
+  "scene": 9,
+  "sp": "nina",
+  "tone": "cheerful",
+  "text": "Günaydın, Araba Çocuk.",
+  "inner": false
+ },
+ {
+  "id": "E4_S9_03",
+  "scene": 9,
+  "sp": "nina",
+  "tone": "inner thoughts, soft and intimate, warm",
+  "text": "İlk hatam yanlış arabaya kahve dökmekti. İkincisi o arabaya binmekti.",
+  "inner": true
+ },
+ {
+  "id": "E4_S9_04",
+  "scene": 9,
+  "sp": "nina",
+  "tone": "inner thoughts, soft and intimate, smiling",
+  "text": "Ama bazen yanlış araba... seni tam olman gereken yere götürür.",
+  "inner": true
+ }
+]

@@ -1,0 +1,561 @@
+[
+ {
+  "id": "s1a",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "cozy college dorm room at midnight, dark, fairy lights, lit by a laptop screen and a small desk lamp. NINA in pajamas hunched at her desk in front of a laptop whose screen shows a grid of mysterious long-lens photos (a black car in rain, a rooftop, a train station). Determined face lit blue.",
+  "motion": "slow push-in toward Nina at the laptop, screen light flickers on her face"
+ },
+ {
+  "id": "s1b",
+  "chars": [
+   "nina",
+   "emma"
+  ],
+  "prompt": "cozy college dorm room at midnight, dark, fairy lights, lit by a laptop screen and a small desk lamp. EMMA in pastel pajamas shuffles up behind Nina half asleep, rubbing her eyes, messy blonde hair; NINA turns toward her.",
+  "motion": null
+ },
+ {
+  "id": "s1c",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "cozy college dorm room at midnight, dark, fairy lights, lit by a laptop screen and a small desk lamp. Close-up: NINA pointing at the laptop screen excitedly, analytical, eyes bright.",
+  "motion": null
+ },
+ {
+  "id": "s1d",
+  "chars": [],
+  "prompt": "Extreme close-up of a laptop screen showing a zoomed-in rainy photo of a black car window; in the reflection on the wet glass, a tiny hand holding an umbrella with a small silver camera-shaped pendant necklace dangling from the wrist. Stylized 3D animation.",
+  "motion": "slow zoom into the reflection on the car window, rain drops slide down"
+ },
+ {
+  "id": "s1e",
+  "chars": [
+   "emma"
+  ],
+  "prompt": "cozy college dorm room at midnight, dark, fairy lights, lit by a laptop screen and a small desk lamp. Close-up: EMMA leaning toward the screen, whispering, eyes wide, hand over mouth.",
+  "motion": null
+ },
+ {
+  "id": "s1f",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "cozy college dorm room at midnight, dark, fairy lights, lit by a laptop screen and a small desk lamp. Close-up: NINA with a small determined smile, laptop glow on her face, narrowed eyes.",
+  "motion": null
+ },
+ {
+  "id": "s2a",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "interior of a black luxury SUV parked on a quiet campus street, daytime, soft window light. HARRY in the driver's seat, phone on speaker mounted on the dashboard; NINA in the passenger seat holding two coffee cups with lids. Tense mood.",
+  "motion": "subtle handheld camera, Harry stares at the phone on the dashboard, Nina glances at him"
+ },
+ {
+  "id": "s2b",
+  "chars": [],
+  "prompt": "interior of a black luxury SUV parked on a quiet campus street, daytime, soft window light. Close-up of a smartphone on the dashboard mount, screen showing an incoming call labeled with a small father icon, speakerphone on. Stylized 3D animation, no readable text.",
+  "motion": null
+ },
+ {
+  "id": "s2c",
+  "chars": [
+   "harry"
+  ],
+  "prompt": "interior of a black luxury SUV parked on a quiet campus street, daytime, soft window light. Close-up: HARRY gripping the steering wheel, shocked and angry, jaw clenched.",
+  "motion": null
+ },
+ {
+  "id": "s2d",
+  "chars": [
+   "dad"
+  ],
+  "prompt": "Luxurious dark office with tall windows at dusk. MR. BLACKWOOD standing at the window holding a phone to his ear, cold but troubled expression.",
+  "motion": null
+ },
+ {
+  "id": "s2e",
+  "chars": [
+   "harry"
+  ],
+  "prompt": "interior of a black luxury SUV parked on a quiet campus street, daytime, soft window light. HARRY leaning his forehead on the steering wheel after the call, sad and stunned.",
+  "motion": "Harry slowly leans his forehead onto the steering wheel and sighs"
+ },
+ {
+  "id": "s2f",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "interior of a black luxury SUV parked on a quiet campus street, daytime, soft window light. NINA handing Harry a coffee cup, warm encouraging smile.",
+  "motion": null
+ },
+ {
+  "id": "s2g",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "interior of a black luxury SUV parked on a quiet campus street, daytime, soft window light. HARRY and NINA smiling at each other over coffee cups, a warm moment.",
+  "motion": null
+ },
+ {
+  "id": "s3a",
+  "chars": [
+   "nina",
+   "harry",
+   "emma",
+   "jake",
+   "olivia"
+  ],
+  "prompt": "warm campus cafe with wooden tables, big windows, plants. Wide shot: NINA, HARRY, EMMA, JAKE and OLIVIA crowded around one table covered with printed photos, a map, and Jake's ice cream cone. Team planning.",
+  "motion": "slow dolly around the table, friends lean in over the photos"
+ },
+ {
+  "id": "s3b",
+  "chars": [
+   "olivia"
+  ],
+  "prompt": "warm campus cafe with wooden tables, big windows, plants. Close-up: OLIVIA tapping her chin thoughtfully, looking at a photo.",
+  "motion": null
+ },
+ {
+  "id": "s3c",
+  "chars": [
+   "jake"
+  ],
+  "prompt": "warm campus cafe with wooden tables, big windows, plants. JAKE holding an ice cream cone, raising his hand eagerly, goofy grin.",
+  "motion": null
+ },
+ {
+  "id": "s3d",
+  "chars": [
+   "emma"
+  ],
+  "prompt": "warm campus cafe with wooden tables, big windows, plants. EMMA rolling her eyes at Jake, annoyed but fond.",
+  "motion": null
+ },
+ {
+  "id": "s3e",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "warm campus cafe with wooden tables, big windows, plants. Close-up: NINA's eyes widening in realization, leaning forward.",
+  "motion": null
+ },
+ {
+  "id": "s3f",
+  "chars": [
+   "harry"
+  ],
+  "prompt": "warm campus cafe with wooden tables, big windows, plants. HARRY frowning curiously, arms crossed, looking at Nina.",
+  "motion": null
+ },
+ {
+  "id": "s3g",
+  "chars": [
+   "nina",
+   "harry",
+   "emma",
+   "jake",
+   "olivia"
+  ],
+  "prompt": "warm campus cafe with wooden tables, big windows, plants. All five friends exchange shocked looks across the table, frozen.",
+  "motion": null
+ },
+ {
+  "id": "s3h",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "warm campus cafe with wooden tables, big windows, plants. NINA confidently explaining a plan, pointing at a map on the table.",
+  "motion": null
+ },
+ {
+  "id": "s3i",
+  "chars": [
+   "jake",
+   "emma"
+  ],
+  "prompt": "warm campus cafe with wooden tables, big windows, plants. JAKE excitedly pulling a camouflage bandana on his head; EMMA beside him facepalming, smirking.",
+  "motion": null
+ },
+ {
+  "id": "s4a",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "half-ruined rooftop of an old brick train station overlooking a city skyline at orange sunset. NINA and HARRY sitting close on the rooftop edge, posing romantically but awkwardly, sunset behind them.",
+  "motion": "slow push-in, warm sunset light, Nina and Harry shift awkwardly closer"
+ },
+ {
+  "id": "s4b",
+  "chars": [
+   "emma",
+   "jake"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. EMMA and JAKE hiding behind an old rusty train wagon, peeking out; JAKE holding an ice cream cone.",
+  "motion": null
+ },
+ {
+  "id": "s4c",
+  "chars": [
+   "olivia"
+  ],
+  "prompt": "old brick building across the street from the train station, sunset. OLIVIA standing at a building corner holding up her phone, spying, focused.",
+  "motion": null
+ },
+ {
+  "id": "s4d",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "half-ruined rooftop of an old brick train station overlooking a city skyline at orange sunset. Close-up: HARRY whispering to NINA; NINA blushing and flustered.",
+  "motion": null
+ },
+ {
+  "id": "s4e",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "half-ruined rooftop of an old brick train station overlooking a city skyline at orange sunset. NINA looking at her vibrating phone, tense, sunset light.",
+  "motion": null
+ },
+ {
+  "id": "s4f",
+  "chars": [],
+  "prompt": "old brick building across the street from the train station, sunset. A half-open second floor window; inside, a hooded figure in a dark gray hoodie aims a camera with a huge telephoto lens. Face hidden in shadow. Mysterious.",
+  "motion": "slow push-in on the hooded figure in the window, the lens glints"
+ },
+ {
+  "id": "s4g",
+  "chars": [
+   "jake",
+   "emma"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. JAKE leaping out from behind the train wagon shouting, his ice cream flying out of his hand, slipping on it; EMMA reaching to catch him.",
+  "motion": "Jake jumps out, slips on his dropped ice cream and falls backward into Emma's arms"
+ },
+ {
+  "id": "s4h",
+  "chars": [
+   "jake",
+   "emma"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. Comedic shot: JAKE lying in EMMA's arms like a fainted hero, ice cream on the ground, Emma surprised.",
+  "motion": null
+ },
+ {
+  "id": "s4i",
+  "chars": [],
+  "prompt": "Dim old brick staircase. A hooded figure in a gray hoodie running down the stairs; a small silver camera-shaped pendant necklace snaps from their neck and flies through the air. Dynamic motion.",
+  "motion": "the hooded figure runs down the stairs, the silver necklace snaps and falls"
+ },
+ {
+  "id": "s4j",
+  "chars": [],
+  "prompt": "Close-up: a small silver camera-shaped pendant necklace with a broken chain lying on dusty old stone steps, a ray of sunset light on it.",
+  "motion": null
+ },
+ {
+  "id": "s4k",
+  "chars": [
+   "olivia",
+   "chloe"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light, station exit. The hooded figure in a gray hoodie stops; OLIVIA blocks the way in front, arms crossed. The figure's face still hidden.",
+  "motion": null
+ },
+ {
+  "id": "s4l",
+  "chars": [
+   "chloe"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. CHLOE slowly pulling down the hood of her gray hoodie, revealing her round glasses and straight bangs, trembling, calm sad face.",
+  "motion": "she slowly pulls down her hood, revealing her face and glasses"
+ },
+ {
+  "id": "s5a",
+  "chars": [
+   "nina",
+   "harry",
+   "emma",
+   "olivia",
+   "chloe"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light, platform. CHLOE in a gray hoodie clutching a camera to her chest, surrounded by NINA, HARRY, OLIVIA and EMMA. Emotional standoff.",
+  "motion": null
+ },
+ {
+  "id": "s5b",
+  "chars": [
+   "harry"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. Close-up: HARRY stunned, disbelieving.",
+  "motion": null
+ },
+ {
+  "id": "s5c",
+  "chars": [
+   "chloe"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. Close-up: CHLOE with a bittersweet sad smile, eyes glistening behind her round glasses, hoodie down.",
+  "motion": null
+ },
+ {
+  "id": "s5d",
+  "chars": [
+   "olivia"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. OLIVIA angry, pointing at Chloe.",
+  "motion": null
+ },
+ {
+  "id": "s5e",
+  "chars": [
+   "chloe"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. CHLOE looking down ashamed, hugging her camera, tears forming.",
+  "motion": null
+ },
+ {
+  "id": "s5f",
+  "chars": [
+   "harry"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. HARRY speaking gently but firmly, regretful, hand on chest.",
+  "motion": null
+ },
+ {
+  "id": "s5g",
+  "chars": [
+   "chloe"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. Close-up: CHLOE crying, removing a small memory card from her camera with shaking fingers.",
+  "motion": "she pulls the memory card out of the camera, crying"
+ },
+ {
+  "id": "s5h",
+  "chars": [
+   "nina",
+   "chloe"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. CHLOE handing the tiny memory card to NINA; NINA receives it with kind eyes.",
+  "motion": null
+ },
+ {
+  "id": "s5i",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. Close-up: NINA speaking warmly and kindly, sunset backlight.",
+  "motion": null
+ },
+ {
+  "id": "s5j",
+  "chars": [
+   "jake",
+   "emma"
+  ],
+  "prompt": "abandoned 1920s brick train station overgrown with ivy, broken glass roof, rusty rails and an old rusty train wagon, orange sunset light. JAKE still lying in EMMA's arms on the ground, looking up at her with hopeful puppy eyes; EMMA blushing.",
+  "motion": null
+ },
+ {
+  "id": "s6a",
+  "chars": [
+   "chloe"
+  ],
+  "prompt": "bright modern campus art gallery with white walls covered in large framed photographs of an old train station and architectural restoration drawings, evening crowd of students. Wide shot of the exhibition; in a corner CHLOE in her mustard cardigan stands shyly but proudly in front of a small wall of her own photographs.",
+  "motion": "slow dolly through the gallery crowd past the large photos"
+ },
+ {
+  "id": "s6b",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "bright modern campus art gallery with white walls covered in large framed photographs of an old train station and architectural restoration drawings, evening crowd of students. NINA and HARRY standing side by side in front of their exhibition wall of station photos and restoration drawings, nervous and proud.",
+  "motion": null
+ },
+ {
+  "id": "s6c",
+  "chars": [
+   "dad"
+  ],
+  "prompt": "bright modern campus art gallery with white walls covered in large framed photographs of an old train station and architectural restoration drawings, evening crowd of students. MR. BLACKWOOD in a charcoal suit appears in the doorway; the crowd falls quiet and turns.",
+  "motion": "Mr. Blackwood walks in, the crowd turns and goes silent"
+ },
+ {
+  "id": "s6d",
+  "chars": [
+   "dad"
+  ],
+  "prompt": "bright modern campus art gallery with white walls covered in large framed photographs of an old train station and architectural restoration drawings, evening crowd of students. MR. BLACKWOOD studying a large architectural restoration drawing of the old train station with a rooftop terrace, softening face.",
+  "motion": null
+ },
+ {
+  "id": "s6e",
+  "chars": [
+   "dad"
+  ],
+  "prompt": "bright modern campus art gallery with white walls covered in large framed photographs of an old train station and architectural restoration drawings, evening crowd of students. MR. BLACKWOOD looking at a large framed photograph of a young man sitting on a rooftop at sunset, moved.",
+  "motion": null
+ },
+ {
+  "id": "s6f",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "bright modern campus art gallery with white walls covered in large framed photographs of an old train station and architectural restoration drawings, evening crowd of students. NINA blushing, flustered, tucking hair behind her ear.",
+  "motion": null
+ },
+ {
+  "id": "s6g",
+  "chars": [
+   "harry",
+   "dad"
+  ],
+  "prompt": "bright modern campus art gallery with white walls covered in large framed photographs of an old train station and architectural restoration drawings, evening crowd of students. HARRY hugging his father; MR. BLACKWOOD stiff at first, then placing his hand on his son's back, eyes closed.",
+  "motion": "Harry hugs his father, the father stands stiff, then slowly puts his hand on his son's back"
+ },
+ {
+  "id": "s6h",
+  "chars": [
+   "nina",
+   "dad"
+  ],
+  "prompt": "bright modern campus art gallery with white walls covered in large framed photographs of an old train station and architectural restoration drawings, evening crowd of students. MR. BLACKWOOD almost smiling at NINA, offering a polite nod; NINA laughing softly.",
+  "motion": null
+ },
+ {
+  "id": "s7a",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "outside the campus gallery entrance at dusk, string lights, students chatting. NINA holding up her phone on a video call, smiling; in the background friends share ice cream and coffee.",
+  "motion": null
+ },
+ {
+  "id": "s7b",
+  "chars": [
+   "mom"
+  ],
+  "prompt": "Cozy family kitchen, video call frame style. NINA'S MOM excitedly holding the phone too close to her face, thrilled, hands on cheeks.",
+  "motion": null
+ },
+ {
+  "id": "s7c",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "outside the campus gallery entrance at dusk, string lights, students chatting. HARRY leaning in next to NINA, waving politely at her phone screen; Nina embarrassed and happy.",
+  "motion": null
+ },
+ {
+  "id": "s7d",
+  "chars": [
+   "emma",
+   "jake",
+   "olivia",
+   "chloe"
+  ],
+  "prompt": "outside the campus gallery entrance at dusk, string lights, students chatting. In the background: EMMA and JAKE sharing one ice cream; OLIVIA and CHLOE chatting with coffee cups, friendly.",
+  "motion": null
+ },
+ {
+  "id": "s8a",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "half-ruined rooftop of an old brick train station overlooking a city skyline at orange sunset. Wide shot: NINA and HARRY sitting together on the rooftop edge, two phones lying face down beside them, city glowing orange.",
+  "motion": "slow push-in, sunset glows, wind moves Nina's hair"
+ },
+ {
+  "id": "s8b",
+  "chars": [
+   "harry"
+  ],
+  "prompt": "half-ruined rooftop of an old brick train station overlooking a city skyline at orange sunset. Close-up: HARRY looking at Nina tenderly, warm sunset light.",
+  "motion": null
+ },
+ {
+  "id": "s8c",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "half-ruined rooftop of an old brick train station overlooking a city skyline at orange sunset. Close-up: NINA laughing softly, looking at Harry, golden light.",
+  "motion": null
+ },
+ {
+  "id": "s8d",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "half-ruined rooftop of an old brick train station overlooking a city skyline at orange sunset. NINA and HARRY leaning toward each other, about to kiss, silhouetted against the sunset.",
+  "motion": "they lean in slowly and kiss"
+ },
+ {
+  "id": "s8e",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "half-ruined rooftop of an old brick train station overlooking a city skyline at orange sunset. Very wide aerial shot pulling back: the old station rooftop with two small figures kissing, the whole city skyline and orange sky.",
+  "motion": "camera pulls back slowly into the sky revealing the city"
+ },
+ {
+  "id": "s9a",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "campus parking lot with trees, bright morning sunlight. NINA walking toward a black SUV carrying two coffee cups; HARRY leaning against the car waiting, smiling.",
+  "motion": null
+ },
+ {
+  "id": "s9b",
+  "chars": [
+   "nina"
+  ],
+  "prompt": "campus parking lot with trees, bright morning sunlight. NINA tripping on a small stone, one coffee cup flying into the air, comic shock.",
+  "motion": "Nina trips, a coffee cup flies through the air"
+ },
+ {
+  "id": "s9c",
+  "chars": [],
+  "prompt": "campus parking lot with trees, bright morning sunlight. Close-up: coffee splashing across the shiny hood of a black SUV.",
+  "motion": null
+ },
+ {
+  "id": "s9d",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "campus parking lot with trees, bright morning sunlight. NINA and HARRY staring at the coffee on the hood, then bursting into laughter together beside the black SUV.",
+  "motion": "they look at the hood, then at each other, and burst out laughing"
+ },
+ {
+  "id": "s9e",
+  "chars": [
+   "nina",
+   "harry"
+  ],
+  "prompt": "campus parking lot with trees, bright morning sunlight. HARRY opening the passenger door of the black SUV for NINA, gentleman smile.",
+  "motion": null
+ },
+ {
+  "id": "s9f",
+  "chars": [],
+  "prompt": "campus parking lot with trees, bright morning sunlight. The black SUV driving away down a tree-lined road in bright sunlight, a small coffee stain shining on the hood.",
+  "motion": "the black SUV drives away into the sunlight"
+ }
+]
