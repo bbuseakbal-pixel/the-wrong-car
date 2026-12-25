@@ -2,8 +2,8 @@
 
 ## Başlık (seçenekler)
 
-1. **THE WRONG CAR | Bölüm 4: Son Kare 📸 FİNAL (Fotoğrafçı Yakalandı!)** (önerilen)
-2. Gizemli Fotoğrafçı Kim Çıktı?! 😱 | THE WRONG CAR FİNAL · Bölüm 4
+1. **Gizemli Fotoğrafçı Kim Çıktı?! 😱 | THE WRONG CAR FİNAL · Bölüm 4** (önerilen, kapakla uyumlu)
+2. THE WRONG CAR | Bölüm 4: Son Kare 📸 FİNAL (Fotoğrafçı Yakalandı!)
 3. Kahve Kız ve Araba Çocuk: İlk Öpücük 💕 | THE WRONG CAR Bölüm 4 (FİNAL) · 3D Animasyon Dizi
 
 ## Açıklama
