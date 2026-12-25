@@ -212,7 +212,7 @@ def plan():
     return out
 
 
-TITLE_DUR = 6.0
+TITLE_DUR = 0.0  # giriş kartı kaldırıldı
 END_DUR = 6.0
 
 
@@ -348,13 +348,15 @@ def build_audio(beats, total, off):
         return A[name]
     def add(buf, x, t, g=1.0):
         i = int(t * SR)
+        if i < 0: x = x[-i:]; i = 0
         if i >= n: return
         x = x[:n - i]
         buf[i:i + len(x)] += x * g
     # title music
-    tm = a('m_title')[:int((off + 0.3) * SR)].copy()
-    fl = int(0.8 * SR); tm[-fl:] *= np.linspace(1, 0, fl)
-    add(music, tm, 0, 0.4)
+    if off > 0:
+        tm = a('m_title')[:int((off + 0.3) * SR)].copy()
+        fl = int(0.8 * SR); tm[-fl:] *= np.linspace(1, 0, fl)
+        add(music, tm, 0, 0.4)
     # voice + sfx
     for b in beats:
         for lid, st, dd in b['items']:
@@ -395,7 +397,7 @@ def build_audio(beats, total, off):
         nz = x[np.abs(x) > 1e-4]
         return np.sqrt((nz ** 2).mean()) if len(nz) else 1
     voice *= 0.16 / rms(voice)
-    music *= 0.075 / rms(music[int(off * SR):])
+    music *= 0.075 / rms(music[int(off * SR):] if off > 0 else music)
     amb *= 0.03 / rms(amb)
     # ducking envelope from voice
     fr = SR // 100
@@ -419,9 +421,10 @@ def main():
     print(f'süre: {total:.1f}s, {len(beats)} çekim')
     json.dump([{k: v for k, v in b.items()} for b in beats], open(f'{B}/beats.json', 'w'), ensure_ascii=False, indent=0, default=str)
     segs = []
-    p = f'{B}/segs/000_title.mp4'
-    if not os.path.exists(p): title_video(p)
-    segs.append(p)
+    if TITLE_DUR > 0:
+        p = f'{B}/segs/000_title.mp4'
+        if not os.path.exists(p): title_video(p)
+        segs.append(p)
     from concurrent.futures import ThreadPoolExecutor
     jobs = []
     for b in beats:
